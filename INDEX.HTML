@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabrícia Oliveira · Assessoria de Investimentos | W1 Capital &amp; XP Investimentos</title>
+  <meta
+    name="description"
+    content="Assessoria de investimentos acolhedora e transparente com Fabrícia Oliveira, vinculada à W1 Capital (G20 1º Lugar 2026) e à XP Investimentos. Entenda os modelos Fee-Based e Fee Fixo, simule aportes e metas e fale no WhatsApp."
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans e Fraunces para leitura confortável e alto contraste -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            petrol: {
+              dark: '#0B191C',
+              card: '#102428',
+              deep: '#071214',
+              border: '#1E3F46',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F0D06B',
+              hover: '#B99423',
+            },
+            emerald: {
+              accent: '#22C55E',
+              soft: '#4ADE80',
+            },
+            sand: {
+              light: '#F5F7F7',
+              muted: '#B4C6C9',
+            },
+          },
+          fontFamily: {
+            serif: ['"Fraunces"', '"Plus Jakarta Sans"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            petrol: '0 24px 54px -18px rgba(0, 0, 0, 0.62)',
+            gold: '0 14px 32px -10px rgba(212, 175, 55, 0.35)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Tipografia ampla, legível e com ótimo contraste */
+    html {
+      font-size: 16px;
+      scroll-padding-top: 3.5rem;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    @media (min-width: 768px) {
+      html {
+        font-size: 17px;
+      }
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: #0B191C;
+      color: #F5F7F7;
+      font-size: 1rem;
+      line-height: 1.72;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Fraunces', 'Plus Jakarta Sans', Georgia, serif;
+      letter-spacing: -0.015em;
+      overflow-wrap: normal;
+      word-break: normal;
+      hyphens: none;
+    }
+
+    /* Ocultar barra de rolagem horizontal em carrosséis e navegação mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Sliders mais confortáveis para toque no celular e mouse no notebook */
+    input[type='range'] {
+      height: 0.45rem;
+      border-radius: 9999px;
+    }
+    input[type='range']::-webkit-slider-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      cursor: pointer;
+    }
+    input[type='range']::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      cursor: pointer;
+    }
+
+    .hero-glow {
+      background:
+        radial-gradient(circle at 86% 14%, rgba(212, 175, 55, 0.13) 0%, transparent 46%),
+        radial-gradient(circle at 14% 82%, rgba(34, 197, 94, 0.08) 0%, transparent 44%),
+        linear-gradient(180deg, #0B191C 0%, #0E2024 100%);
+    }
+
+    .gold-frame {
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: inset 0 1px 0 0 rgba(240, 208, 107, 0.22);
+    }
+
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Letreiro institucional contínuo no topo */
+    @keyframes topMarquee {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: topMarquee 34s linear infinite;
+    }
+
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-petrol-dark text-sand-light font-sans antialiased selection:bg-gold selection:text-petrol-dark">
+
+  <!-- =====================================================================
+       LETREIRO CONTÍNUO NO TOPO
+       ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-petrol-dark/95 backdrop-blur-md border-b border-gold/25">
+    <div class="marquee-wrapper bg-petrol-deep border-b border-gold/20 overflow-hidden py-1.5 select-none">
+      <div class="marquee-track text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-gold-light">
+        <div class="flex items-center gap-6 px-3 whitespace-nowrap">
+          <span>W1 Capital · G20 1º Lugar 2026 (Brazil Advisor Awards)</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Transparência Total · Modelos Fee-Based, Fee Fixo ou Tradicional</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Escritório Vila da Serra · Alameda Oscar Niemeyer, 132 · Nova Lima – MG</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Custódia 100% no seu CPF/CNPJ na XP Investimentos</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Assessoria Credenciada ANCORD · Resolução CVM nº 178</span>
+          <span class="text-emerald-soft">&#9670;</span>
+        </div>
+        <div class="flex items-center gap-6 px-3 whitespace-nowrap" aria-hidden="true">
+          <span>W1 Capital · G20 1º Lugar 2026 (Brazil Advisor Awards)</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Transparência Total · Modelos Fee-Based, Fee Fixo ou Tradicional</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Escritório Vila da Serra · Alameda Oscar Niemeyer, 132 · Nova Lima – MG</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Custódia 100% no seu CPF/CNPJ na XP Investimentos</span>
+          <span class="text-emerald-soft">&#9670;</span>
+          <span>Assessoria Credenciada ANCORD · Resolução CVM nº 178</span>
+          <span class="text-emerald-soft">&#9670;</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       INÍCIO / HERO DE BOAS-VINDAS
+       ===================================================================== -->
+  <section id="inicio" class="hero-glow pt-16 pb-14 sm:pt-24 sm:pb-24 border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-gold-light mb-3 sm:mb-4">
+          Fabrícia Oliveira · Assessoria de Investimentos
+        </p>
+
+        <h1 class="font-editorial font-bold text-[32px] sm:text-5xl lg:text-[56px] text-white leading-[1.14]">
+          Pare de deixar seu dinheiro parado ou rendendo menos do que deveria.
+        </h1>
+
+        <p class="mt-5 sm:mt-6 text-base sm:text-[19px] text-sand-light/90 leading-[1.72] max-w-2xl">
+          Com <strong class="text-white">Fabrícia Oliveira</strong>, você tem um plano claro para fazer seu patrimônio crescer com segurança — escolhendo livremente entre os modelos transparentes <strong class="text-white">Fee-Based</strong>, <strong class="text-white">Fee Fixo</strong> ou <strong class="text-white">Tradicional</strong>, com custódia 100% em seu nome na <strong class="text-white">XP Investimentos</strong>.
+        </p>
+
+        <div class="mt-7 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+          <a
+            href="#planejador"
+            class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-hover text-petrol-dark font-bold text-base px-6 py-4 rounded-xl shadow-gold transition-all"
+          >
+            <span>Simular meus investimentos</span>
+            <span aria-hidden="true">&#8595;</span>
+          </a>
+          <a
+            href="#fases-jornada"
+            class="inline-flex items-center justify-center gap-2 text-sm sm:text-base font-semibold text-sand-light hover:text-gold-light bg-petrol-card/60 sm:bg-transparent border border-petrol-border sm:border-transparent px-5 py-3.5 sm:px-2 sm:py-2 rounded-xl transition-colors"
+          >
+            <span>Encontrar minha fase patrimonial</span>
+            <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-10 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+        <div class="bg-petrol-card/90 rounded-2xl p-5 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">01 · Sem conflito</span>
+          <p class="mt-1.5 font-semibold text-white text-base">Você no controle</p>
+          <p class="mt-1 text-sm text-sand-light/85 leading-[1.62]">Escolha entre Fee-Based, Fee Fixo ou Tradicional, sem empurrar produtos.</p>
+        </div>
+
+        <div class="bg-petrol-card/90 rounded-2xl p-5 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">02 · Custódia XP</span>
+          <p class="mt-1.5 font-semibold text-white text-base">100% no seu nome</p>
+          <p class="mt-1 text-sm text-sand-light/85 leading-[1.62]">Seus recursos ficam registrados no seu CPF ou CNPJ na XP Investimentos.</p>
+        </div>
+
+        <div class="bg-petrol-card/90 rounded-2xl p-5 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">03 · Solidez W1</span>
+          <p class="mt-1.5 font-semibold text-white text-base">G20 1º Lugar 2026</p>
+          <p class="mt-1 text-sm text-sand-light/85 leading-[1.62]">Escritório credenciado destaque no Brazil Advisor Awards.</p>
+        </div>
+
+        <div class="bg-petrol-card/90 rounded-2xl p-5 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">04 · Regulação</span>
+          <p class="mt-1.5 font-semibold text-white text-base">ANCORD &amp; CVM 178</p>
+          <p class="mt-1 text-sm text-sand-light/85 leading-[1.62]">Segurança institucional e transparência total em cada etapa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       01 · PARA QUE SERVE A ASSESSORIA
+       ===================================================================== -->
+  <section id="assessoria" class="py-16 sm:py-24 bg-petrol-deep border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-gold-light">
+          01 · Para que serve a assessoria
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-5xl text-white leading-tight">
+          Um especialista ao seu lado para você investir com clareza e tranquilidade.
+        </h2>
+        <p class="mt-4 text-[17px] sm:text-[18px] text-sand-light/90 leading-[1.75]">
+          Em vez de tentar adivinhar onde aplicar ou ficar preso às mesmas opções limitadas do banco tradicional, você conta com acompanhamento humano para tomar decisões alinhadas à sua vida real.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">Passo 01</span>
+          <h3 class="mt-2 font-editorial font-bold text-2xl text-white">Escuta e diagnóstico</h3>
+          <p class="mt-3 text-[16px] text-sand-light/90 leading-[1.72]">
+            Entendemos seus objetivos (reserva de emergência, renda extra, aposentadoria, compra de imóvel ou sucessão) e avaliamos seus investimentos atuais sem julgamentos.
+          </p>
+        </div>
+
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 gold-frame">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">Passo 02</span>
+          <h3 class="mt-2 font-editorial font-bold text-2xl text-white">Carteira sob medida</h3>
+          <p class="mt-3 text-[16px] text-sand-light/90 leading-[1.72]">
+            Acesso à prateleira aberta da XP Investimentos para construir uma estratégia diversificada e respeitar fielmente o seu perfil de risco, seus prazos e seus objetivos.
+          </p>
+        </div>
+
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">Passo 03</span>
+          <h3 class="mt-2 font-editorial font-bold text-2xl text-white">Acompanhamento contínuo</h3>
+          <p class="mt-3 text-[16px] text-sand-light/90 leading-[1.72]">
+            Revisamos sua carteira periodicamente conforme mudanças na economia ou nos seus planos de vida, com suporte próximo sempre que precisar.
+          </p>
+        </div>
+      </div>
+
+      <div class="reveal-section mt-8 flex justify-end">
+        <a href="#fases-jornada" class="inline-flex items-center gap-2 text-sm font-bold text-gold-light hover:text-white transition-colors">
+          <span>Próximo passo: veja como atuamos na sua faixa patrimonial</span>
+          <span aria-hidden="true">&#8595;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       02 · PARA CADA FASE DA SUA JORNADA (CARROSSEL NO CELULAR / GRID NO NOTEBOOK)
+       ===================================================================== -->
+  <section id="fases-jornada" class="py-16 sm:py-24 bg-petrol-dark border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-emerald-soft">
+          02 · Para cada fase da sua jornada
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-5xl text-white leading-tight">
+          Qual momento financeiro melhor descreve você hoje?
+        </h2>
+        <p class="mt-4 text-[17px] sm:text-[18px] text-sand-light/90 leading-[1.75]">
+          Você não precisa esperar ter milhões para ter orientação profissional. Escolha o momento que mais se aproxima da sua realidade atual e veja como estruturamos sua carteira:
+        </p>
+      </div>
+
+      <!-- Dica de deslize visível apenas no celular -->
+      <div class="mt-6 flex lg:hidden items-center justify-between text-xs text-sand-muted">
+        <span>Deslize para comparar as 3 fases &#8594;</span>
+        <div class="flex items-center gap-1.5" id="fases-dots">
+          <span class="w-2 h-2 rounded-full bg-gold transition-all"></span>
+          <span class="w-2 h-2 rounded-full bg-petrol-border transition-all"></span>
+          <span class="w-2 h-2 rounded-full bg-petrol-border transition-all"></span>
+        </div>
+      </div>
+
+      <div
+        id="fases-carousel"
+        class="mt-4 lg:mt-12 flex lg:grid lg:grid-cols-3 gap-5 lg:gap-6 overflow-x-auto lg:overflow-visible snap-x snap-mandatory no-scrollbar pb-2 lg:pb-0 -mx-4 px-4 lg:mx-0 lg:px-0"
+      >
+        <!-- Fase 01: Primeiros Passos -->
+        <div class="reveal-section snap-center shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto bg-petrol-card rounded-2xl p-6 sm:p-7 border border-petrol-border hover:border-emerald-soft/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">Fase 01 · Construção</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-accent/15 text-emerald-soft border border-emerald-accent/35">
+                Sem mensalidade
+              </span>
+            </div>
+
+            <h3 class="mt-3 font-editorial font-bold text-2xl sm:text-3xl text-white">
+              R$ 100 a R$ 50 mil
+            </h3>
+            <p class="mt-1 text-sm font-semibold text-gold-light">
+              Sair da poupança e criar segurança financeira
+            </p>
+
+            <p class="mt-4 text-[15px] sm:text-[16px] text-sand-light/90 leading-[1.72]">
+              Ideal para quem quer parar de deixar dinheiro parado na conta corrente, organizar a base financeira com segurança e criar disciplina de aportes todos os meses.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span>Organização da reserva financeira com liquidez alinhada às suas necessidades.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span>Plano de aportes mensais usando o <strong class="text-white">App S1NC 360</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span>Atendimento no <strong class="text-white">Modelo Tradicional</strong> (zero custo direto).</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4">
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Estou%20na%20fase%20de%20R%24%20100%20a%20R%24%2050%20mil%20e%20quero%20organizar%20meus%20primeiros%20investimentos."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petrol-dark hover:border-emerald-soft text-white font-bold text-sm px-5 py-3.5 rounded-xl border border-petrol-border transition-all"
+            >
+              <span>Começar minha estrutura agora</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Fase 02: Consolidação (Destaque) -->
+        <div class="reveal-section snap-center shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto bg-petrol-card rounded-2xl p-6 sm:p-7 gold-frame flex flex-col justify-between relative">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">Fase 02 · Aceleração</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold/20 text-gold-light border border-gold/40">
+                Mais procurado
+              </span>
+            </div>
+
+            <h3 class="mt-3 font-editorial font-bold text-2xl sm:text-3xl text-white">
+              R$ 50 mil a R$ 300 mil
+            </h3>
+            <p class="mt-1 text-sm font-semibold text-emerald-soft">
+              Diversificação estratégica e eficiência tributária
+            </p>
+
+            <p class="mt-4 text-[15px] sm:text-[16px] text-sand-light/90 leading-[1.72]">
+              Para quem já acumulou capital, mas sente que a carteira está espalhada ou presa a opções padronizadas de banco. Aqui alinhamos prazos, liquidez e estratégia ao seu perfil de investidor.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
+              <li class="flex items-start gap-2">
+                <span class="text-gold-light font-bold mt-0.5">&#10003;</span>
+                <span>Diagnóstico completo da carteira atual para corrigir distorções e custos ocultos.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-gold-light font-bold mt-0.5">&#10003;</span>
+                <span>Alocação personalizada após análise de perfil (<em>suitability</em>) e horizonte de prazo.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-gold-light font-bold mt-0.5">&#10003;</span>
+                <span>Opção entre <strong class="text-white">Fee Fixo</strong>, <strong class="text-white">Fee-Based</strong> ou Tradicional.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4">
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Estou%20na%20faixa%20de%20R%24%2050%20mil%20a%20R%24%20300%20mil%20e%20quero%20revisar%20e%20diversificar%20minha%20carteira."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-hover text-petrol-dark font-bold text-sm px-5 py-3.5 rounded-xl shadow-gold transition-all"
+            >
+              <span>Revisar minha carteira nesta faixa</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Fase 03: Gestão Patrimonial -->
+        <div class="reveal-section snap-center shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto bg-petrol-card rounded-2xl p-6 sm:p-7 border border-petrol-border hover:border-gold/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">Fase 03 · Patrimonial</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-petrol-dark text-gold-light border border-gold/40">
+                Fee-Based &amp; Private
+              </span>
+            </div>
+
+            <h3 class="mt-3 font-editorial font-bold text-2xl sm:text-3xl text-white">
+              Acima de R$ 300 mil
+            </h3>
+            <p class="mt-1 text-sm font-semibold text-gold-light">
+              Arquitetura patrimonial e proteção de longo prazo
+            </p>
+
+            <p class="mt-4 text-[15px] sm:text-[16px] text-sand-light/90 leading-[1.72]">
+              Atendimento estratégico próximo (presencial no Vila da Serra ou online) para preservar seu poder de compra, estruturar objetivos familiares e alinhar 100% os interesses na gestão.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Modelo Fee-Based com cashback</strong> integral de comissões na conta.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span>Governança patrimonial, eficiência fiscal e planejamento de longo prazo.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span>Reuniões periódicas de acompanhamento e rebalanceamento com <strong class="text-white">Fabrícia Oliveira</strong>.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4">
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Tenho%20patrim%C3%B4nio%20acima%20de%20R%24%20300%20mil%20e%20gostaria%20de%20uma%20reuni%C3%A3o%20estrat%C3%A9gica%20sobre%20gest%C3%A3o%20e%20modelo%20Fee-Based."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petrol-dark hover:border-gold/60 text-white font-bold text-sm px-5 py-3.5 rounded-xl border border-petrol-border transition-all"
+            >
+              <span>Agendar reunião patrimonial</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       03 · W1 CAPITAL & XP INVESTIMENTOS
+       ===================================================================== -->
+  <section id="w1-xp" class="py-16 sm:py-24 bg-petrol-deep border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-emerald-soft">
+          03 · Estrutura Institucional
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-5xl text-white leading-tight">
+          O atendimento próximo da W1 Capital com a solidez da XP Investimentos.
+        </h2>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 sm:p-8 gold-frame">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">W1 Capital · G20 1º Lugar 2026</span>
+          <h3 class="mt-2 font-editorial font-bold text-2xl sm:text-3xl text-white">Atendimento humano e especializado</h3>
+          <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.75]">
+            A <strong class="text-white">W1 Capital</strong> é um escritório credenciado de assessoria de investimentos reconhecido como <strong class="text-white">1º Lugar G20 2026 no Brazil Advisor Awards</strong>, com atendimento presencial no <strong class="text-white">Vila da Serra</strong> (Alameda Oscar Niemeyer, 132 – Sala 201, Ed. Concórdia Corporate · Vale do Sereno, Nova Lima – MG) e atendimento digital para todo o Brasil.
+          </p>
+        </div>
+
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 sm:p-8 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">XP Investimentos · Plataforma &amp; Custódia</span>
+          <h3 class="mt-2 font-editorial font-bold text-2xl sm:text-3xl text-white">Segurança e prateleira aberta</h3>
+          <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.75]">
+            A <strong class="text-white">XP Investimentos</strong> fornece toda a infraestrutura tecnológica, liquidação e guarda dos ativos. Sua conta é aberta diretamente na XP em seu CPF ou CNPJ, com total transparência e autonomia para acompanhar cada movimentação.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       04 · TRANSPARÊNCIA NA REMUNERAÇÃO (FEE-BASED, FEE FIXO & TRADICIONAL)
+       ===================================================================== -->
+  <section id="modelos-fee" class="py-16 sm:py-24 bg-petrol-dark border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-gold-light">
+          04 · Transparência Total · Modelos Fee-Based &amp; Fee Fixo
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-5xl text-white leading-tight">
+          Você escolhe como prefere remunerar a assessoria — sem letras miúdas.
+        </h2>
+        <p class="mt-4 text-[17px] sm:text-[18px] text-sand-light/90 leading-[1.75]">
+          No mercado tradicional, muitas vezes você não enxerga quanto o banco ganha sobre cada aplicação. Aqui, trabalhamos com total abertura (conforme a <strong class="text-white">Resolução CVM nº 178</strong>) para que você escolha o formato mais transparente para o seu perfil:
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Card 1: Fee-Based -->
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 gold-frame flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">Mais Procurado · Alinhamento Total</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold/20 text-gold-light border border-gold/40">Fee-Based</span>
+            </div>
+            <h3 class="mt-3 font-editorial font-bold text-2xl sm:text-3xl text-white">
+              Modelo Fee-Based
+            </h3>
+            <p class="mt-3 text-[16px] text-sand-light/90 leading-[1.72]">
+              Uma taxa percentual anual clara e combinada previamente sobre o patrimônio acompanhado. Qualquer comissão embutida nos produtos financeiros é <strong class="text-white">devolvida para você (cashback na conta)</strong>.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Zero conflito de interesse:</strong> a remuneração não muda conforme o produto escolhido.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Cashback de comissões:</strong> rebate de fundos e ativos volta direto para sua conta XP.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Crescimento conjunto:</strong> quanto mais seu patrimônio evolui com solidez, melhor para ambos.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4">
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Gostaria%20de%20entender%20como%20funciona%20o%20modelo%20Fee-Based%20para%20a%20minha%20carteira."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-hover text-petrol-dark font-bold text-sm px-5 py-3.5 rounded-xl transition-all"
+            >
+              <span>Simular modelo Fee-Based</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Fee Fixo -->
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 border border-petrol-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">Previsibilidade Absoluta</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-accent/15 text-emerald-soft border border-emerald-accent/35">Fee Fixo</span>
+            </div>
+            <h3 class="mt-3 font-editorial font-bold text-2xl sm:text-3xl text-white">
+              Modelo Fee Fixo
+            </h3>
+            <p class="mt-3 text-[16px] text-sand-light/90 leading-[1.72]">
+              Um valor fixo mensal ou periódico acordado com antecedência, ideal para quem busca <strong class="text-white">previsibilidade total de custo</strong> independente do tamanho dos novos aportes ou movimentações.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Valor previsível no orçamento:</strong> você sabe exatamente quanto paga todo mês.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Independência técnica:</strong> foco exclusivo em planejamento, alocação e revisão periódica.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-soft font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Ideal para acumulação ativa:</strong> excelente para quem realiza aportes mensais recorrentes.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4">
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Gostaria%20de%20conhecer%20as%20condi%C3%A7%C3%B5es%20do%20modelo%20Fee%20Fixo."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petrol-dark hover:border-gold/60 text-white font-bold text-sm px-5 py-3.5 rounded-xl border border-petrol-border transition-all"
+            >
+              <span>Consultar condições Fee Fixo</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Modelo Tradicional -->
+        <div class="reveal-section bg-petrol-card rounded-2xl p-7 border border-petrol-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-sand-muted">Sem Cobrança Direta</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-petrol-dark text-sand-light border border-petrol-border">Tradicional</span>
+            </div>
+            <h3 class="mt-3 font-editorial font-bold text-2xl sm:text-3xl text-white">
+              Modelo Tradicional
+            </h3>
+            <p class="mt-3 text-[16px] text-sand-light/90 leading-[1.72]">
+              Indicado para quem está começando ou prefere não ter cobrança direta na conta: a assessoria é remunerada pela própria <strong class="text-white">XP Investimentos</strong> com transparência total nos extratos regulatórios.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
+              <li class="flex items-start gap-2">
+                <span class="text-gold-light font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Zero mensalidade direta:</strong> você não desembolsa valor à parte pelo acompanhamento.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-gold-light font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Transparência CVM 178:</strong> acesso claro ao relatório trimestral de remuneração.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-gold-light font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-white">Flexibilidade:</strong> você pode migrar para Fee-Based ou Fee Fixo quando desejar.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4">
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Quero%20comparar%20qual%20modelo%20(Fee-Based%2C%20Fee%20Fixo%20ou%20Tradicional)%20%C3%A9%20mais%20vantajoso%20no%20meu%20caso."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petrol-dark hover:border-gold/60 text-white font-bold text-sm px-5 py-3.5 rounded-xl border border-petrol-border transition-all"
+            >
+              <span>Descobrir meu modelo ideal</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       05 · PLANEJADOR INTERATIVO DE APORTE & METAS
+       ===================================================================== -->
+  <section id="planejador" class="py-16 sm:py-24 bg-petrol-deep border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-gold-light">
+          05 · Planejador Interativo
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-5xl text-white leading-tight">
+          Simule quanto aportar ou quanto seu patrimônio pode acumular.
+        </h2>
+        <p class="mt-4 text-[17px] sm:text-[18px] text-sand-light/90 leading-[1.75]">
+          Ajuste os valores abaixo para visualizar cenários educativos e envie sua simulação direto para conversarmos no WhatsApp.
+        </p>
+      </div>
+
+      <div class="reveal-section mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Controles do Simulador -->
+        <div class="lg:col-span-7 bg-petrol-card rounded-2xl p-6 sm:p-8 border border-petrol-border space-y-6">
+          <div>
+            <span class="block text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light mb-3">
+              Modo de simulação
+            </span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button
+                type="button"
+                data-modo="meta"
+                class="modo-btn px-4 py-3 rounded-xl border text-sm font-bold transition-all bg-gold text-petrol-dark border-gold"
+              >
+                Descobrir aporte para minha meta
+              </button>
+              <button
+                type="button"
+                data-modo="projecao"
+                class="modo-btn px-4 py-3 rounded-xl border text-sm font-bold transition-all bg-petrol-dark text-sand-light border-petrol-border hover:border-gold/60"
+              >
+                Projetar com aporte mensal
+              </button>
+            </div>
+          </div>
+
+          <!-- Patrimônio Atual -->
+          <div>
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <label for="input-patrimonio-atual" class="text-sm font-semibold text-sand-light">
+                Quanto você já tem guardado hoje?
+              </label>
+              <span id="val-patrimonio-atual" class="font-bold text-lg text-white">R$ 10.000</span>
+            </div>
+            <input
+              id="input-patrimonio-atual"
+              type="range"
+              min="0"
+              max="500000"
+              step="1000"
+              value="10000"
+              class="w-full accent-gold cursor-pointer"
+            />
+          </div>
+
+          <!-- Meta Alvo (Modo Meta) -->
+          <div id="grupo-meta-alvo">
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <label for="input-meta-alvo" class="text-sm font-semibold text-sand-light">
+                Qual valor você deseja alcançar?
+              </label>
+              <span id="val-meta-alvo" class="font-bold text-lg text-gold-light">R$ 100.000</span>
+            </div>
+            <input
+              id="input-meta-alvo"
+              type="range"
+              min="5000"
+              max="2000000"
+              step="5000"
+              value="100000"
+              class="w-full accent-gold cursor-pointer"
+            />
+          </div>
+
+          <!-- Aporte Mensal (Modo Projeção) -->
+          <div id="grupo-aporte-mensal" class="hidden">
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <label for="input-aporte-mensal" class="text-sm font-semibold text-sand-light">
+                Quanto pretende investir por mês?
+              </label>
+              <span id="val-aporte-mensal" class="font-bold text-lg text-gold-light">R$ 1.000</span>
+            </div>
+            <input
+              id="input-aporte-mensal"
+              type="range"
+              min="100"
+              max="20000"
+              step="100"
+              value="1000"
+              class="w-full accent-gold cursor-pointer"
+            />
+          </div>
+
+          <!-- Prazo em Anos -->
+          <div>
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <label for="input-prazo-anos" class="text-sm font-semibold text-sand-light">
+                Prazo planejado
+              </label>
+              <span id="val-prazo-anos" class="font-bold text-lg text-white">5 anos</span>
+            </div>
+            <input
+              id="input-prazo-anos"
+              type="range"
+              min="1"
+              max="30"
+              step="1"
+              value="5"
+              class="w-full accent-gold cursor-pointer"
+            />
+          </div>
+
+          <!-- Taxa Anual Hipotética -->
+          <div>
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <label for="input-taxa-anual" class="text-sm font-semibold text-sand-light">
+                Taxa anual hipotética (ilustrativa)
+              </label>
+              <span id="val-taxa-anual" class="font-bold text-lg text-emerald-soft">10,0% a.a.</span>
+            </div>
+            <input
+              id="input-taxa-anual"
+              type="range"
+              min="4"
+              max="15"
+              step="0.5"
+              value="10"
+              class="w-full accent-gold cursor-pointer"
+            />
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button type="button" data-taxa="8" class="taxa-preset-btn px-3 py-1.5 rounded-lg border text-xs font-bold bg-petrol-dark text-sand-light border-petrol-border transition-all">
+                Conservador · 8,0% a.a.
+              </button>
+              <button type="button" data-taxa="10" class="taxa-preset-btn px-3 py-1.5 rounded-lg border text-xs font-bold bg-gold text-petrol-dark border-gold transition-all">
+                Moderado · 10,0% a.a.
+              </button>
+              <button type="button" data-taxa="12" class="taxa-preset-btn px-3 py-1.5 rounded-lg border text-xs font-bold bg-petrol-dark text-sand-light border-petrol-border transition-all">
+                Arrojado · 12,0% a.a.
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resultado da Simulação -->
+        <div class="lg:col-span-5 bg-petrol-card rounded-2xl p-6 sm:p-8 gold-frame flex flex-col justify-between">
+          <div>
+            <span id="resultado-principal-label" class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">
+              Aporte mensal necessário
+            </span>
+            <p id="resultado-principal-valor" class="mt-3 font-editorial font-bold text-4xl sm:text-5xl text-white">
+              R$ 1.076
+            </p>
+            <p id="resultado-subtexto" class="mt-3 text-[15px] text-sand-light/90 leading-[1.68]">
+              Estimativa para alcançar R$ 100.000 em 5 anos a 10,0% a.a. (ilustrativo).
+            </p>
+
+            <div class="mt-6 pt-6 border-t border-petrol-border grid grid-cols-2 gap-4">
+              <div class="bg-petrol-dark/80 rounded-xl p-4 border border-petrol-border">
+                <span class="block text-xs font-semibold text-sand-muted">Total aportado</span>
+                <span id="resultado-total-aportado" class="mt-1 block font-bold text-lg text-white">R$ 74.560</span>
+              </div>
+              <div class="bg-petrol-dark/80 rounded-xl p-4 border border-petrol-border">
+                <span class="block text-xs font-semibold text-sand-muted">Juros estimados</span>
+                <span id="resultado-rendimento-estimado" class="mt-1 block font-bold text-lg text-emerald-soft">R$ 25.440</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-7">
+            <a
+              id="btn-enviar-simulacao-wa"
+              href="https://wa.me/5531994828567"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-emerald-accent hover:bg-emerald-soft text-petrol-dark font-bold text-base px-6 py-4 rounded-xl transition-all"
+            >
+              <span>Avaliar esse cenário no WhatsApp</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <p class="mt-3 text-xs text-sand-muted leading-[1.6]">
+              Simulação meramente ilustrativa, sem garantia de rentabilidade futura e sem considerar impostos ou taxas específicas de cada ativo.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ponte estratégica do Planejador para o S1NC -->
+      <div class="reveal-section mt-8 bg-petrol-card/90 rounded-2xl p-5 sm:p-6 border border-emerald-accent/35 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-emerald-accent/15 border border-emerald-accent/40 text-emerald-soft font-extrabold text-sm flex items-center justify-center shrink-0">
+            360°
+          </span>
+          <div>
+            <p class="font-bold text-white text-base">
+              Quer fazer sobrar mais dinheiro todos os meses para investir?
+            </p>
+            <p class="text-sm text-sand-light/85">
+              Veja como o aplicativo <strong class="text-white">S1NC</strong> organiza seus bancos, cartões e metas em tempo real via Open Finance.
+            </p>
+          </div>
+        </div>
+        <a
+          href="#s1nc-360"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-petrol-dark hover:border-emerald-soft text-emerald-soft font-bold text-sm border border-emerald-accent/40 whitespace-nowrap transition-all"
+        >
+          <span>Conhecer o app S1NC</span>
+          <span aria-hidden="true">&#8595;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       06 · S1NC / SYNC 360 (SHOWCASE VISUAL INTERATIVO DO APP + CONVERSÃO)
+       ===================================================================== -->
+  <section id="s1nc-360" class="py-16 sm:py-24 bg-petrol-dark border-b border-petrol-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Coluna Esquerda: Benefícios Estratégicos + Botões de Tela + CTA -->
+        <div class="lg:col-span-5 reveal-section">
+          <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-emerald-soft">
+            06 · Tecnologia W1 · App S1NC 360
+          </span>
+          <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-4xl text-white leading-[1.15]">
+            Enxergue para onde vai cada real e acelere seus aportes.
+          </h2>
+          <p class="mt-4 text-[17px] text-sand-light/90 leading-[1.72]">
+            Não basta investir bem se o dinheiro escapa no dia a dia. O <strong class="text-white">S1NC</strong> conecta suas contas e cartões via <strong class="text-white">Open Finance</strong> para transformar o controle financeiro em uma ferramenta visual simples e automática.
+          </p>
+
+          <!-- Seletor de Telas Reais do S1NC -->
+          <div class="mt-6 space-y-2.5" id="s1nc-screen-tabs">
+            <button
+              type="button"
+              data-s1nc-screen="planejamento"
+              class="s1nc-tab-btn w-full text-left p-4 rounded-xl border transition-all bg-petrol-card border-emerald-soft/70 shadow-petrol"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-soft">01 · Open Finance em Tempo Real</span>
+                <span class="text-xs font-bold text-emerald-soft">Ativo</span>
+              </div>
+              <p class="mt-1 font-bold text-white text-base">Fluxo de caixa sem planilhas manuais</p>
+              <p class="mt-0.5 text-xs sm:text-sm text-sand-light/80">Gastos planejados vs. realizados por categoria, automaticamente.</p>
+            </button>
+
+            <button
+              type="button"
+              data-s1nc-screen="objetivos"
+              class="s1nc-tab-btn w-full text-left p-4 rounded-xl border transition-all bg-petrol-card/50 border-petrol-border hover:border-gold/50"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-gold-light">02 · Metas Personalizadas</span>
+                <span class="text-xs font-semibold text-sand-muted">Ver tela &#8594;</span>
+              </div>
+              <p class="mt-1 font-bold text-white text-base">Acompanhe o progresso dos seus sonhos</p>
+              <p class="mt-0.5 text-xs sm:text-sm text-sand-light/80">Visualize quanto falta e o aporte mensal ideal para cada objetivo.</p>
+            </button>
+
+            <button
+              type="button"
+              data-s1nc-screen="patrimonio"
+              class="s1nc-tab-btn w-full text-left p-4 rounded-xl border transition-all bg-petrol-card/50 border-petrol-border hover:border-gold/50"
+            >
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-soft">03 · Visão 360°</span>
+                <span class="text-xs font-semibold text-sand-muted">Ver tela &#8594;</span>
+              </div>
+              <p class="mt-1 font-bold text-white text-base">Patrimônio e investimentos consolidados</p>
+              <p class="mt-0.5 text-xs sm:text-sm text-sand-light/80">Contas, investimentos, imóveis e veículos reunidos em um só lugar.</p>
+            </button>
+          </div>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a
+              id="s1nc-link-cta"
+              href="https://app.s1nc.com.br/afiliado/35FT02/fabricia-francielly-de-almeida-oliveira"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-hover text-petrol-dark font-bold text-base px-6 py-4 rounded-xl shadow-gold transition-all"
+            >
+              <span>Criar minha conta no S1NC</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Vi%20o%20S1NC%20360%20na%20sua%20p%C3%A1gina%20e%20quero%20ajuda%20para%20organizar%20meu%20planejamento%20financeiro."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-petrol-card hover:border-emerald-soft text-white font-bold text-sm px-5 py-4 rounded-xl border border-petrol-border transition-all"
+            >
+              <span>Pedir ajuda na configuração</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Mockup Visual Interativo da Interface do S1NC -->
+        <div class="lg:col-span-7 reveal-section">
+          <div class="bg-[#081518] rounded-3xl p-4 sm:p-6 border border-petrol-border shadow-petrol relative overflow-hidden">
+            <!-- Barra Superior do Mockup (Browser / App Frame) -->
+            <div class="flex items-center justify-between pb-4 mb-4 border-b border-petrol-border/80">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-[#F47768]/80"></span>
+                <span class="w-3 h-3 rounded-full bg-gold/80"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-accent/80"></span>
+                <span class="ml-2 text-xs font-bold tracking-wider uppercase text-sand-muted">
+                  S1NC · Uma tecnologia W1
+                </span>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-accent/15 text-emerald-soft border border-emerald-accent/30">
+                Open Finance Conectado
+              </span>
+            </div>
+
+            <!-- TELA 1: PLANEJAMENTO & FLUXO DE CAIXA -->
+            <div id="s1nc-view-planejamento" class="s1nc-screen-view bg-white text-[#0F2428] rounded-2xl p-5 sm:p-6 shadow-xl transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-700">Planejamento Mensal</span>
+                  <h3 class="font-sans font-extrabold text-xl text-slate-900">Fluxo de Caixa 360°</h3>
+                </div>
+                <span class="px-3 py-1 rounded-lg bg-teal-50 text-teal-800 text-xs font-bold border border-teal-200">
+                  Sincronizado agora
+                </span>
+              </div>
+
+              <!-- Resumo de Receita x Gastos x Sobra -->
+              <div class="mt-4 grid grid-cols-3 gap-3">
+                <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
+                  <span class="block text-[11px] font-semibold text-slate-500">Receita mensal</span>
+                  <span class="mt-0.5 block font-extrabold text-base sm:text-lg text-slate-900">R$ 15.000</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
+                  <span class="block text-[11px] font-semibold text-slate-500">Gastos totais</span>
+                  <span class="mt-0.5 block font-extrabold text-base sm:text-lg text-slate-900">R$ 9.900</span>
+                </div>
+                <div class="bg-emerald-50 rounded-xl p-3.5 border border-emerald-200">
+                  <span class="block text-[11px] font-semibold text-emerald-800">Livre p/ investir</span>
+                  <span class="mt-0.5 block font-extrabold text-base sm:text-lg text-emerald-700">R$ 5.100</span>
+                </div>
+              </div>
+
+              <!-- Barras de Progresso do App -->
+              <div class="mt-5 space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-bold text-slate-700 mb-1.5">
+                    <span>Meta de Investimento Mensal</span>
+                    <span class="text-teal-700">95% concluído</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-teal-500 rounded-full" style="width: 95%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-bold text-slate-700 mb-1.5">
+                    <span>Gastos Fixos Planejados</span>
+                    <span class="text-slate-600">R$ 5.360 / R$ 5.500</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-slate-800 rounded-full" style="width: 82%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-bold text-slate-700 mb-1.5">
+                    <span>Gastos Variáveis &amp; Cartões</span>
+                    <span class="text-amber-700">Dentro do limite</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-amber-500 rounded-full" style="width: 68%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TELA 2: OBJETIVOS & METAS -->
+            <div id="s1nc-view-objetivos" class="s1nc-screen-view hidden bg-white text-[#0F2428] rounded-2xl p-5 sm:p-6 shadow-xl transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-700">Objetivos Personalizados</span>
+                  <h3 class="font-sans font-extrabold text-xl text-slate-900">Metas em Andamento</h3>
+                </div>
+                <span class="px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-bold">
+                  + Novo Objetivo
+                </span>
+              </div>
+
+              <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="rounded-xl p-4 border border-slate-200 bg-slate-50">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-extrabold uppercase text-teal-700">Liberdade Financeira</span>
+                    <span class="px-2 py-0.5 rounded-full text-xs font-extrabold bg-teal-100 text-teal-800">68%</span>
+                  </div>
+                  <p class="mt-2 font-extrabold text-lg text-slate-900">R$ 204.000 <span class="text-xs font-normal text-slate-500">/ R$ 300.000</span></p>
+                  <div class="mt-2.5 w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+                    <div class="h-full bg-teal-500 rounded-full" style="width: 68%"></div>
+                  </div>
+                  <p class="mt-2.5 text-xs text-slate-600">Aporte sugerido: <strong>R$ 2.150/mês</strong></p>
+                </div>
+
+                <div class="rounded-xl p-4 border border-slate-200 bg-slate-50">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-extrabold uppercase text-amber-700">Imóvel / Projeto</span>
+                    <span class="px-2 py-0.5 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800">42%</span>
+                  </div>
+                  <p class="mt-2 font-extrabold text-lg text-slate-900">R$ 84.000 <span class="text-xs font-normal text-slate-500">/ R$ 200.000</span></p>
+                  <div class="mt-2.5 w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+                    <div class="h-full bg-amber-500 rounded-full" style="width: 42%"></div>
+                  </div>
+                  <p class="mt-2.5 text-xs text-slate-600">Aporte sugerido: <strong>R$ 1.800/mês</strong></p>
+                </div>
+              </div>
+
+              <div class="mt-4 bg-teal-50 border border-teal-200 rounded-xl p-3.5 flex items-center justify-between">
+                <span class="text-xs font-bold text-teal-900">Acompanhamento integrado com a assessoria W1 Capital</span>
+                <span class="text-xs font-extrabold text-teal-700">Em dia &#10003;</span>
+              </div>
+            </div>
+
+            <!-- TELA 3: PATRIMÔNIO CONSOLIDADO -->
+            <div id="s1nc-view-patrimonio" class="s1nc-screen-view hidden bg-white text-[#0F2428] rounded-2xl p-5 sm:p-6 shadow-xl transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-700">Consolidado 360°</span>
+                  <h3 class="font-sans font-extrabold text-xl text-slate-900">Evolução Patrimonial</h3>
+                </div>
+                <span class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-extrabold border border-emerald-200">
+                  +14,8% nos últimos 12m
+                </span>
+              </div>
+
+              <div class="mt-4 space-y-2.5">
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <span class="text-sm font-bold text-slate-800">Investimentos (XP &amp; Carteira)</span>
+                  <span class="font-extrabold text-sm text-teal-700">R$ 310.000</span>
+                </div>
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <span class="text-sm font-bold text-slate-800">Contas Bancárias &amp; Reserva</span>
+                  <span class="font-extrabold text-sm text-slate-900">R$ 44.980</span>
+                </div>
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <span class="text-sm font-bold text-slate-800">Imóveis &amp; Bens Patrimoniais</span>
+                  <span class="font-extrabold text-sm text-slate-900">R$ 740.000</span>
+                </div>
+              </div>
+
+              <p class="mt-3 text-[11px] text-slate-500">
+                * Telas ilustrativas da interface do aplicativo S1NC (valores fictícios para demonstração).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       07 · PERGUNTAS FREQUENTES (ACOLHIMENTO E SEGURANÇA)
+       ===================================================================== -->
+  <section id="faq" class="py-16 sm:py-24 bg-petrol-deep border-b border-petrol-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-gold-light">
+          07 · Dúvidas Frequentes
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-4xl text-white leading-tight">
+          Respostas diretas antes do nosso primeiro bate-papo.
+        </h2>
+      </div>
+
+      <div class="mt-8 space-y-3.5 reveal-section">
+        <details class="group bg-petrol-card rounded-2xl border border-petrol-border p-5 sm:p-6 open:border-gold/50 transition-all">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-base sm:text-lg text-white">
+            <span>O dinheiro fica com a assessoria ou na minha própria conta?</span>
+            <span class="text-gold-light text-xl font-normal transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 text-sm sm:text-base text-sand-light/90 leading-[1.72] border-t border-petrol-border/70 pt-3.5">
+            O dinheiro fica <strong class="text-white">100% em uma conta aberta no seu CPF ou CNPJ na XP Investimentos</strong>. Nem o assessor nem o escritório movimentam recursos sem sua autorização expressa dentro do aplicativo da XP.
+          </p>
+        </details>
+
+        <details class="group bg-petrol-card rounded-2xl border border-petrol-border p-5 sm:p-6 open:border-gold/50 transition-all">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-base sm:text-lg text-white">
+            <span>Qual é a diferença prática entre Fee-Based, Fee Fixo e Tradicional?</span>
+            <span class="text-gold-light text-xl font-normal transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 text-sm sm:text-base text-sand-light/90 leading-[1.72] border-t border-petrol-border/70 pt-3.5">
+            No <strong class="text-white">Fee-Based</strong>, você paga um percentual combinado sobre o patrimônio e recebe de volta (cashback) qualquer comissão embutida nos produtos. No <strong class="text-white">Fee Fixo</strong>, paga um valor mensal previsível. No <strong class="text-white">Tradicional</strong>, não há cobrança direta na sua conta — a remuneração vem da própria XP conforme os relatórios regulatórios da CVM 178.
+          </p>
+        </details>
+
+        <details class="group bg-petrol-card rounded-2xl border border-petrol-border p-5 sm:p-6 open:border-gold/50 transition-all">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-base sm:text-lg text-white">
+            <span>Preciso morar em Belo Horizonte ou Nova Lima para ser atendido?</span>
+            <span class="text-gold-light text-xl font-normal transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 text-sm sm:text-base text-sand-light/90 leading-[1.72] border-t border-petrol-border/70 pt-3.5">
+            Não. Atendemos presencialmente no escritório da <strong class="text-white">W1 Capital no Vila da Serra (Nova Lima – MG)</strong> e também por videoconferência e WhatsApp para clientes em todo o Brasil e no exterior, com a mesma proximidade.
+          </p>
+        </details>
+
+        <details class="group bg-petrol-card rounded-2xl border border-petrol-border p-5 sm:p-6 open:border-gold/50 transition-all">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-base sm:text-lg text-white">
+            <span>A primeira conversa tem algum custo ou compromisso?</span>
+            <span class="text-gold-light text-xl font-normal transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 text-sm sm:text-base text-sand-light/90 leading-[1.72] border-t border-petrol-border/70 pt-3.5">
+            Nenhum. Nossa conversa inicial serve para entender seus objetivos, tirar suas dúvidas com clareza e mostrar como podemos estruturar seu planejamento. Você só avança se fizer total sentido para você.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       RODAPÉ INSTITUCIONAL & COMPLIANCE CVM / ANCORD
+       ===================================================================== -->
+  <footer class="bg-petrol-deep pt-14 pb-32 sm:pb-28 text-sand-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-petrol-border">
+        <div>
+          <p class="font-editorial font-bold text-xl text-white">Fabrícia Oliveira</p>
+          <p class="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-gold-light">
+            Assessoria de Investimentos
+          </p>
+          <p class="mt-3 text-sm leading-[1.68]">
+            Atendimento acolhedor e transparente vinculado à <strong class="text-white">W1 Capital</strong> (G20 1º Lugar 2026) e à <strong class="text-white">XP Investimentos</strong>.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-white">Navegação Rápida</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="#assessoria" class="hover:text-gold-light transition-colors">01 · Para que serve a assessoria</a></li>
+            <li><a href="#fases-jornada" class="hover:text-gold-light transition-colors">02 · Fases da jornada</a></li>
+            <li><a href="#modelos-fee" class="hover:text-gold-light transition-colors">04 · Modelos Fee-Based &amp; Fee Fixo</a></li>
+            <li><a href="#planejador" class="hover:text-gold-light transition-colors">05 · Planejador de aportes</a></li>
+            <li><a href="#s1nc-360" class="hover:text-gold-light transition-colors">06 · App S1NC 360</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-white">Escritório Vila da Serra</p>
+          <p class="mt-3 text-sm leading-[1.68]">
+            Alameda Oscar Niemeyer, 132 – Sala 201<br />
+            Ed. Concórdia Corporate · Vale do Sereno<br />
+            Nova Lima – MG · CEP 34006-049
+          </p>
+          <a
+            href="https://maps.google.com/?q=Alameda+Oscar+Niemeyer,+132,+Nova+Lima+-+MG"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-2 inline-block text-xs font-bold text-gold-light hover:underline"
+          >
+            Abrir no Google Maps &#8599;
+          </a>
+        </div>
+
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-white">Contato Direto</p>
+          <p class="mt-3 text-sm leading-[1.68]">
+            WhatsApp: <strong class="text-white">(31) 99482-8567</strong><br />
+            Atendimento presencial e online para todo o Brasil.
+          </p>
+          <a
+            href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20gostaria%20de%20conversar."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-3 inline-flex items-center gap-2 bg-emerald-accent hover:bg-emerald-soft text-petrol-dark font-bold text-xs px-4 py-2.5 rounded-xl transition-all"
+          >
+            <span>Chamar no WhatsApp</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 space-y-3 text-xs text-sand-muted/85 leading-[1.65]">
+        <p>
+          <strong class="text-sand-light">Aviso Regulatório (CVM &amp; ANCORD):</strong> A W1 Capital é uma sociedade de assessores de investimento devidamente registrada na Comissão de Valores Mobiliários (CVM) e credenciada pela ANCORD, atuando como preposta da XP Investimentos CCTVM S.A., nos termos da Resolução CVM nº 178/2023.
+        </p>
+        <p>
+          As simulações apresentadas nesta página têm caráter exclusivamente educativo e ilustrativo, não constituindo promessa ou garantia de rentabilidade futura. Toda recomendação de alocação depende da análise prévia do perfil de investidor (<em>suitability</em>), objetivos e horizonte de investimento de cada cliente.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       ABA FLUTUANTE DE NAVEGAÇÃO RÁPIDA (ITENS 01 A 06)
+       ===================================================================== -->
+  <nav
+    aria-label="Navegação rápida entre as seções 01 a 06"
+    class="fixed bottom-2.5 sm:bottom-4 inset-x-0 z-40 px-2 sm:px-3 pointer-events-none flex justify-center"
+  >
+    <div
+      id="floating-nav-scroller"
+      class="pointer-events-auto inline-flex items-center gap-1 sm:gap-1.5 bg-petrol-deep/95 backdrop-blur-md border border-gold/40 rounded-full p-1 sm:p-1.5 shadow-petrol max-w-full overflow-x-auto no-scrollbar"
+    >
+      <a
+        href="#assessoria"
+        data-nav-target="assessoria"
+        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+      >
+        <span class="text-gold-light mr-1">01</span>Assessoria
+      </a>
+      <a
+        href="#fases-jornada"
+        data-nav-target="fases-jornada"
+        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+      >
+        <span class="text-gold-light mr-1">02</span>Sua Fase
+      </a>
+      <a
+        href="#w1-xp"
+        data-nav-target="w1-xp"
+        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+      >
+        <span class="text-gold-light mr-1">03</span>W1 &amp; XP
+      </a>
+      <a
+        href="#modelos-fee"
+        data-nav-target="modelos-fee"
+        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+      >
+        <span class="text-gold-light mr-1">04</span>Fee-Based
+      </a>
+      <a
+        href="#planejador"
+        data-nav-target="planejador"
+        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+      >
+        <span class="text-gold-light mr-1">05</span>Planejador
+      </a>
+      <a
+        href="#s1nc-360"
+        data-nav-target="s1nc-360"
+        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+      >
+        <span class="text-gold-light mr-1">06</span>S1NC
+      </a>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       BOTÃO ESTRATÉGICO FLUTUANTE DE WHATSAPP (ACOMPANHA A ROLAGEM)
+       ===================================================================== -->
+  <div
+    id="floating-wa-container"
+    class="fixed bottom-[4.25rem] sm:bottom-20 right-3 sm:right-6 z-40 flex flex-col items-end gap-2 max-w-[calc(100vw-1.5rem)]"
+  >
+    <div
+      id="floating-wa-nudge"
+      class="hidden sm:flex bg-petrol-card/95 backdrop-blur-md border border-gold/45 rounded-2xl px-3.5 py-2 shadow-petrol items-center gap-2.5 transition-all duration-300"
+    >
+      <span class="w-2 h-2 rounded-full bg-emerald-accent animate-pulse shrink-0"></span>
+      <span id="floating-wa-nudge-text" class="text-xs sm:text-[13px] font-medium text-sand-light leading-snug">
+        Dúvidas sobre onde investir? <strong class="text-white">Fale com Fabrícia</strong>
+      </span>
+      <button
+        type="button"
+        id="floating-wa-close-nudge"
+        aria-label="Fechar aviso"
+        class="text-sand-muted hover:text-white text-sm leading-none pl-1"
+      >
+        &times;
+      </button>
+    </div>
+
+    <a
+      id="floating-wa-btn"
+      href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Estou%20vendo%20sua%20p%C3%A1gina%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20sobre%20meus%20investimentos."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="group inline-flex items-center gap-2.5 sm:gap-3 bg-emerald-accent hover:bg-emerald-soft text-petrol-dark font-extrabold text-xs sm:text-[15px] pl-3.5 pr-4 sm:pl-4 sm:pr-5 py-2.5 sm:py-3.5 rounded-full shadow-[0_14px_34px_-8px_rgba(34,197,94,0.55)] border border-emerald-soft/60 transition-all hover:scale-[1.03]"
+    >
+      <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-petrol-dark/15 flex items-center justify-center shrink-0">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.88 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+        </svg>
+      </span>
+      <span class="flex flex-col text-left leading-tight">
+        <span id="floating-wa-cta-label">Conversar agora</span>
+        <span class="text-[10px] sm:text-[11px] font-semibold opacity-85">(31) 99482-8567</span>
+      </span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       SCRIPT: CONFIGURAÇÃO, PLANEJADOR, CARROSSEL & WHATSAPP
+       ===================================================================== -->
+  <script>
+    const CONFIG = {
+      whatsappNumber: '5531994828567',
+      s1ncAffiliateUrl: 'https://app.s1nc.com.br/afiliado/35FT02/fabricia-francielly-de-almeida-oliveira',
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // -------------------------------------------------------------------
+      // 1. PLANEJADOR INTERATIVO DE APORTE & METAS
+      // -------------------------------------------------------------------
+      const modoBtns = document.querySelectorAll('.modo-btn');
+      const grupoMetaAlvo = document.getElementById('grupo-meta-alvo');
+      const grupoAporteMensal = document.getElementById('grupo-aporte-mensal');
+
+      const inputPatrimonioAtual = document.getElementById('input-patrimonio-atual');
+      const inputMetaAlvo = document.getElementById('input-meta-alvo');
+      const inputAporteMensal = document.getElementById('input-aporte-mensal');
+      const inputPrazoAnos = document.getElementById('input-prazo-anos');
+      const inputTaxaAnual = document.getElementById('input-taxa-anual');
+
+      const valPatrimonioAtual = document.getElementById('val-patrimonio-atual');
+      const valMetaAlvo = document.getElementById('val-meta-alvo');
+      const valAporteMensal = document.getElementById('val-aporte-mensal');
+      const valPrazoAnos = document.getElementById('val-prazo-anos');
+      const valTaxaAnual = document.getElementById('val-taxa-anual');
+
+      const taxaPresetBtns = document.querySelectorAll('.taxa-preset-btn');
+
+      const resLabel = document.getElementById('resultado-principal-label');
+      const resValor = document.getElementById('resultado-principal-valor');
+      const resSubtexto = document.getElementById('resultado-subtexto');
+      const resTotalAportado = document.getElementById('resultado-total-aportado');
+      const resRendimentoEstimado = document.getElementById('resultado-rendimento-estimado');
+      const btnEnviarSimulacaoWa = document.getElementById('btn-enviar-simulacao-wa');
+
+      let modoAtual = 'meta';
+
+      const formatBRL = (valor) => {
+        const numero = Number.isFinite(valor) ? valor : 0;
+        return numero.toLocaleString('pt-BR', {
+          style: 'currency',
+          currency: 'BRL',
+          maximumFractionDigits: 0,
+        });
+      };
+
+      const formatTaxa = (taxa) => {
+        return `${Number(taxa).toLocaleString('pt-BR', {
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1,
+        })}% a.a.`;
+      };
+
+      const atualizarEstiloTaxaPresets = (taxaSelecionada) => {
+        taxaPresetBtns.forEach((btn) => {
+          const isMatch = Number(btn.getAttribute('data-taxa')) === Number(taxaSelecionada);
+          if (isMatch) {
+            btn.classList.remove('bg-petrol-dark', 'text-sand-light', 'border-petrol-border');
+            btn.classList.add('bg-gold', 'text-petrol-dark', 'border-gold');
+          } else {
+            btn.classList.remove('bg-gold', 'text-petrol-dark', 'border-gold');
+            btn.classList.add('bg-petrol-dark', 'text-sand-light', 'border-petrol-border');
+          }
+        });
+      };
+
+      const atualizarEstiloModo = (modo) => {
+        modoBtns.forEach((btn) => {
+          const isMatch = btn.getAttribute('data-modo') === modo;
+          if (isMatch) {
+            btn.classList.remove('bg-petrol-dark', 'text-sand-light', 'border-petrol-border');
+            btn.classList.add('bg-gold', 'text-petrol-dark', 'border-gold');
+          } else {
+            btn.classList.remove('bg-gold', 'text-petrol-dark', 'border-gold');
+            btn.classList.add('bg-petrol-dark', 'text-sand-light', 'border-petrol-border');
+          }
+        });
+
+        if (modo === 'meta') {
+          grupoMetaAlvo.classList.remove('hidden');
+          grupoAporteMensal.classList.add('hidden');
+        } else {
+          grupoMetaAlvo.classList.add('hidden');
+          grupoAporteMensal.classList.remove('hidden');
+        }
+      };
+
+      const calcularSimulacao = () => {
+        const pv = Number(inputPatrimonioAtual.value) || 0;
+        const anos = Math.max(1, Number(inputPrazoAnos.value) || 1);
+        const meses = anos * 12;
+        const taxaAnual = Math.max(0, Number(inputTaxaAnual.value) || 0);
+        const taxaMensal = Math.pow(1 + taxaAnual / 100, 1 / 12) - 1;
+
+        valPatrimonioAtual.textContent = formatBRL(pv);
+        valPrazoAnos.textContent = anos === 1 ? '1 ano' : `${anos} anos`;
+        valTaxaAnual.textContent = formatTaxa(taxaAnual);
+
+        let mensagemWhatsApp = '';
+
+        if (modoAtual === 'meta') {
+          const fvDesejado = Math.max(0, Number(inputMetaAlvo.value) || 0);
+          valMetaAlvo.textContent = formatBRL(fvDesejado);
+
+          const fatorPv = Math.pow(1 + taxaMensal, meses);
+          const fvPv = pv * fatorPv;
+          const saldoRestante = Math.max(0, fvDesejado - fvPv);
+
+          let aporteNecessario = 0;
+          if (saldoRestante > 0) {
+            if (taxaMensal > 0) {
+              const fatorAporte = (fatorPv - 1) / taxaMensal;
+              aporteNecessario = saldoRestante / fatorAporte;
+            } else {
+              aporteNecessario = saldoRestante / meses;
+            }
+          }
+
+          const patrimonioFinalEstimado = Math.max(
+            fvDesejado,
+            fvPv + (taxaMensal > 0 ? aporteNecessario * ((fatorPv - 1) / taxaMensal) : aporteNecessario * meses)
+          );
+          const totalAportado = pv + aporteNecessario * meses;
+          const rendimentoEstimado = Math.max(0, patrimonioFinalEstimado - totalAportado);
+
+          resLabel.textContent = 'Aporte mensal necessário';
+          resValor.textContent = formatBRL(aporteNecessario);
+          resSubtexto.textContent = `Estimativa para alcançar ${formatBRL(fvDesejado)} em ${anos} ${anos === 1 ? 'ano' : 'anos'} a ${formatTaxa(taxaAnual)} (ilustrativo).`;
+          resTotalAportado.textContent = formatBRL(totalAportado);
+          resRendimentoEstimado.textContent = formatBRL(rendimentoEstimado);
+
+          mensagemWhatsApp =
+            `Olá, Fabrícia! Fiz uma simulação ilustrativa no Planejador (modo Meta): ` +
+            `Patrimônio atual de ${formatBRL(pv)}, meta de ${formatBRL(fvDesejado)} em ${anos} ${anos === 1 ? 'ano' : 'anos'} a ${formatTaxa(taxaAnual)}. ` +
+            `Aporte mensal estimado: ${formatBRL(aporteNecessario)} (total aportado: ${formatBRL(totalAportado)}, rendimento estimado ilustrativo: ${formatBRL(rendimentoEstimado)}). Gostaria de conversar!`;
+        } else {
+          const pmt = Math.max(0, Number(inputAporteMensal.value) || 0);
+          valAporteMensal.textContent = formatBRL(pmt);
+
+          const fatorPv = Math.pow(1 + taxaMensal, meses);
+          const fvPv = pv * fatorPv;
+          const fvAportes = taxaMensal > 0 ? pmt * ((fatorPv - 1) / taxaMensal) : pmt * meses;
+          const patrimonioProjetado = fvPv + fvAportes;
+          const totalAportado = pv + pmt * meses;
+          const rendimentoEstimado = Math.max(0, patrimonioProjetado - totalAportado);
+
+          resLabel.textContent = 'Patrimônio projetado (ilustrativo)';
+          resValor.textContent = formatBRL(patrimonioProjetado);
+          resSubtexto.textContent = `Com patrimônio de ${formatBRL(pv)} + aporte de ${formatBRL(pmt)}/mês em ${anos} ${anos === 1 ? 'ano' : 'anos'} a ${formatTaxa(taxaAnual)}.`;
+          resTotalAportado.textContent = formatBRL(totalAportado);
+          resRendimentoEstimado.textContent = formatBRL(rendimentoEstimado);
+
+          mensagemWhatsApp =
+            `Olá, Fabrícia! Fiz uma simulação ilustrativa no Planejador (modo Projeção): ` +
+            `Patrimônio atual de ${formatBRL(pv)}, aporte mensal de ${formatBRL(pmt)} por ${anos} ${anos === 1 ? 'ano' : 'anos'} a ${formatTaxa(taxaAnual)}. ` +
+            `Patrimônio projetado ilustrativo: ${formatBRL(patrimonioProjetado)} (total aportado: ${formatBRL(totalAportado)}, rendimento estimado ilustrativo: ${formatBRL(rendimentoEstimado)}). Gostaria de conversar!`;
+        }
+
+        btnEnviarSimulacaoWa.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(mensagemWhatsApp)}`;
+      };
+
+      modoBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          modoAtual = btn.getAttribute('data-modo');
+          atualizarEstiloModo(modoAtual);
+          calcularSimulacao();
+        });
+      });
+
+      taxaPresetBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const taxa = Number(btn.getAttribute('data-taxa'));
+          inputTaxaAnual.value = taxa;
+          atualizarEstiloTaxaPresets(taxa);
+          calcularSimulacao();
+        });
+      });
+
+      [inputPatrimonioAtual, inputMetaAlvo, inputAporteMensal, inputPrazoAnos, inputTaxaAnual].forEach((el) => {
+        el.addEventListener('input', () => {
+          if (el === inputTaxaAnual) {
+            atualizarEstiloTaxaPresets(Number(el.value));
+          }
+          calcularSimulacao();
+        });
+      });
+
+      calcularSimulacao();
+
+      // -------------------------------------------------------------------
+      // 2. INDICADORES DO CARROSSEL DE FASES NO CELULAR
+      // -------------------------------------------------------------------
+      const fasesCarousel = document.getElementById('fases-carousel');
+      const fasesDots = document.querySelectorAll('#fases-dots span');
+
+      if (fasesCarousel && fasesDots.length) {
+        fasesCarousel.addEventListener(
+          'scroll',
+          () => {
+            const maxScroll = fasesCarousel.scrollWidth - fasesCarousel.clientWidth;
+            if (maxScroll <= 0) return;
+            const ratio = fasesCarousel.scrollLeft / maxScroll;
+            const activeIndex = Math.min(2, Math.max(0, Math.round(ratio * 2)));
+
+            fasesDots.forEach((dot, idx) => {
+              if (idx === activeIndex) {
+                dot.classList.remove('bg-petrol-border', 'w-2');
+                dot.classList.add('bg-gold', 'w-5');
+              } else {
+                dot.classList.remove('bg-gold', 'w-5');
+                dot.classList.add('bg-petrol-border', 'w-2');
+              }
+            });
+          },
+          { passive: true }
+        );
+      }
+
+      // -------------------------------------------------------------------
+      // 3. REVELAÇÃO SUAVE DE SEÇÕES
+      // -------------------------------------------------------------------
+      const sections = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
+        );
+
+        sections.forEach((sec) => observer.observe(sec));
+      } else {
+        sections.forEach((sec) => sec.classList.add('is-visible'));
+      }
+
+      // -------------------------------------------------------------------
+      // 4. ABA FLUTUANTE (01 A 06) + WHATSAPP CONTEXTUAL
+      // -------------------------------------------------------------------
+      const floatingLinks = document.querySelectorAll('.floating-nav-link');
+      const trackedIds = ['assessoria', 'fases-jornada', 'w1-xp', 'modelos-fee', 'planejador', 's1nc-360', 'faq'];
+      const trackedSections = trackedIds
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      const floatingWaBtn = document.getElementById('floating-wa-btn');
+      const floatingWaCtaLabel = document.getElementById('floating-wa-cta-label');
+      const floatingWaNudge = document.getElementById('floating-wa-nudge');
+      const floatingWaNudgeText = document.getElementById('floating-wa-nudge-text');
+      const floatingWaCloseNudge = document.getElementById('floating-wa-close-nudge');
+      let nudgeDismissed = false;
+
+      if (floatingWaCloseNudge && floatingWaNudge) {
+        floatingWaCloseNudge.addEventListener('click', () => {
+          nudgeDismissed = true;
+          floatingWaNudge.classList.add('hidden');
+        });
+      }
+
+      const contextualWaMap = {
+        inicio: {
+          nudge: 'Quer fazer seu dinheiro render melhor? <strong class="text-white">Chame no WhatsApp</strong>',
+          cta: 'Falar com Fabrícia',
+          msg: 'Olá, Fabrícia! Vi sua página e quero entender como organizar e fazer meus investimentos renderem melhor.',
+        },
+        assessoria: {
+          nudge: 'Quer um diagnóstico gratuito da sua carteira? <strong class="text-white">Clique aqui</strong>',
+          cta: 'Pedir diagnóstico',
+          msg: 'Olá, Fabrícia! Gostaria de conversar sobre como funciona o diagnóstico da minha carteira de investimentos.',
+        },
+        'fases-jornada': {
+          nudge: 'Identificou sua fase patrimonial? <strong class="text-white">Vamos traçar seu plano</strong>',
+          cta: 'Falar sobre minha fase',
+          msg: 'Olá, Fabrícia! Vi as fases da jornada na sua página e quero conversar sobre o melhor plano para o meu patrimônio atual.',
+        },
+        'w1-xp': {
+          nudge: 'Atendimento W1 Vila da Serra ou online · <strong class="text-white">Agende</strong>',
+          cta: 'Agendar conversa',
+          msg: 'Olá, Fabrícia! Vi sobre a estrutura da W1 Capital e XP Investimentos e gostaria de agendar uma conversa.',
+        },
+        'modelos-fee': {
+          nudge: 'Fee-Based, Fee Fixo ou Tradicional? <strong class="text-white">Descubra o melhor</strong>',
+          cta: 'Comparar modelos',
+          msg: 'Olá, Fabrícia! Quero comparar os modelos Fee-Based, Fee Fixo e Tradicional para descobrir qual é melhor no meu caso.',
+        },
+        planejador: {
+          nudge: 'Gostou da simulação? <strong class="text-white">Valide seu plano agora</strong>',
+          cta: 'Validar simulação',
+          msg: 'Olá, Fabrícia! Usei o planejador da sua página e quero validar o melhor caminho para atingir minha meta.',
+        },
+        's1nc-360': {
+          nudge: 'Quer organizar suas finanças em 360°? <strong class="text-white">Fale comigo</strong>',
+          cta: 'Organizar finanças',
+          msg: 'Olá, Fabrícia! Vi sobre o planejamento financeiro 360 e gostaria de saber como funciona o acompanhamento.',
+        },
+        faq: {
+          nudge: 'Ficou alguma dúvida? <strong class="text-white">Respondo agora</strong>',
+          cta: 'Tirar minha dúvida',
+          msg: 'Olá, Fabrícia! Li as perguntas frequentes na sua página e gostaria de tirar uma dúvida rápida.',
+        },
+      };
+
+      const updateContextualWhatsApp = (sectionKey) => {
+        const key = contextualWaMap[sectionKey] ? sectionKey : 'inicio';
+        const data = contextualWaMap[key];
+        if (floatingWaCtaLabel) floatingWaCtaLabel.textContent = data.cta;
+        if (floatingWaNudgeText && !nudgeDismissed) floatingWaNudgeText.innerHTML = data.nudge;
+        if (floatingWaBtn) {
+          floatingWaBtn.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(data.msg)}`;
+        }
+      };
+
+      const setActiveFloatingLink = (activeId) => {
+        const navIds = ['assessoria', 'fases-jornada', 'w1-xp', 'modelos-fee', 'planejador', 's1nc-360'];
+        const navActiveId = navIds.includes(activeId) ? activeId : null;
+        const navScroller = document.getElementById('floating-nav-scroller');
+
+        floatingLinks.forEach((link) => {
+          const isMatch = link.getAttribute('data-nav-target') === navActiveId;
+          const numSpan = link.querySelector('span');
+          if (isMatch) {
+            link.classList.remove('text-sand-light', 'hover:text-gold-light');
+            link.classList.add('bg-gold', 'text-petrol-dark');
+            if (numSpan) {
+              numSpan.classList.remove('text-gold-light');
+              numSpan.classList.add('text-petrol-dark');
+            }
+            if (navScroller && navScroller.scrollWidth > navScroller.clientWidth) {
+              const targetLeft = link.offsetLeft - navScroller.clientWidth / 2 + link.offsetWidth / 2;
+              navScroller.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+            }
+          } else {
+            link.classList.remove('bg-gold', 'text-petrol-dark');
+            link.classList.add('text-sand-light', 'hover:text-gold-light');
+            if (numSpan) {
+              numSpan.classList.remove('text-petrol-dark');
+              numSpan.classList.add('text-gold-light');
+            }
+          }
+        });
+      };
+
+      const updateActiveSectionOnScroll = () => {
+        const scrollPosition = window.scrollY + window.innerHeight * 0.35;
+        let currentActive = 'inicio';
+
+        trackedSections.forEach((section) => {
+          if (scrollPosition >= section.offsetTop) {
+            currentActive = section.id;
+          }
+        });
+
+        setActiveFloatingLink(currentActive);
+        updateContextualWhatsApp(currentActive);
+      };
+
+      window.addEventListener('scroll', updateActiveSectionOnScroll, { passive: true });
+      updateActiveSectionOnScroll();
+
+      // -------------------------------------------------------------------
+      // 5. ALTERNÂNCIA DE TELAS INTERATIVAS DO APP S1NC
+      // -------------------------------------------------------------------
+      const s1ncTabBtns = document.querySelectorAll('.s1nc-tab-btn');
+      const s1ncViews = {
+        planejamento: document.getElementById('s1nc-view-planejamento'),
+        objetivos: document.getElementById('s1nc-view-objetivos'),
+        patrimonio: document.getElementById('s1nc-view-patrimonio'),
+      };
+
+      s1ncTabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-s1nc-screen');
+
+          s1ncTabBtns.forEach((item) => {
+            item.classList.remove('bg-petrol-card', 'border-emerald-soft/70', 'shadow-petrol');
+            item.classList.add('bg-petrol-card/50', 'border-petrol-border');
+          });
+
+          btn.classList.remove('bg-petrol-card/50', 'border-petrol-border');
+          btn.classList.add('bg-petrol-card', 'border-emerald-soft/70', 'shadow-petrol');
+
+          Object.keys(s1ncViews).forEach((key) => {
+            if (s1ncViews[key]) {
+              if (key === target) {
+                s1ncViews[key].classList.remove('hidden');
+              } else {
+                s1ncViews[key].classList.add('hidden');
+              }
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>
