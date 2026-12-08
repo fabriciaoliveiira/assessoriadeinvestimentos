@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-google-site-verification  <meta charset="UTF-8" />
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fabrícia Oliveira · Assessoria de Investimentos | W1 Capital &amp; XP Investimentos</title>
   <meta
@@ -9,11 +9,11 @@ google-site-verification  <meta charset="UTF-8" />
     content="Assessoria de investimentos acolhedora e transparente com Fabrícia Oliveira, vinculada à W1 Capital (G20 1º Lugar 2026) e à XP Investimentos. Entenda os modelos Fee-Based e Fee Fixo, simule aportes e metas e fale no WhatsApp."
   />
 
-  <!-- Google Fonts: Plus Jakarta Sans e Fraunces para leitura confortável e alto contraste -->
+  <!-- Google Fonts: Plus Jakarta Sans e Fraunces -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
 
@@ -28,7 +28,9 @@ google-site-verification  <meta charset="UTF-8" />
               dark: '#0B191C',
               card: '#102428',
               deep: '#071214',
+              header: '#172729',
               border: '#1E3F46',
+              badge: '#355E5F',
             },
             gold: {
               DEFAULT: '#D4AF37',
@@ -38,6 +40,7 @@ google-site-verification  <meta charset="UTF-8" />
             emerald: {
               accent: '#22C55E',
               soft: '#4ADE80',
+              mint: '#2DD4BF',
             },
             sand: {
               light: '#F5F7F7',
@@ -58,21 +61,21 @@ google-site-verification  <meta charset="UTF-8" />
   </script>
 
   <style>
-    /* Tipografia ampla, legível e com ótimo contraste */
     html {
       font-size: 16px;
-      scroll-padding-top: 3.5rem;
+      scroll-padding-top: 8.5rem;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       text-rendering: optimizeLegibility;
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 1280px) {
       html {
         font-size: 17px;
+        scroll-padding-top: 6.75rem;
       }
     }
-<meta name="google-site-verification" content="LqR1REbY02UY5vu88tJ3D2f_Wv2Q-HR8pg72tsrIkkA" />
+
     body {
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       background-color: #0B191C;
@@ -90,7 +93,6 @@ google-site-verification  <meta charset="UTF-8" />
       hyphens: none;
     }
 
-    /* Ocultar barra de rolagem horizontal em carrosséis e navegação mobile */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -99,7 +101,6 @@ google-site-verification  <meta charset="UTF-8" />
       scrollbar-width: none;
     }
 
-    /* Sliders mais confortáveis para toque no celular e mouse no notebook */
     input[type='range'] {
       height: 0.45rem;
       border-radius: 9999px;
@@ -129,19 +130,12 @@ google-site-verification  <meta charset="UTF-8" />
       box-shadow: inset 0 1px 0 0 rgba(240, 208, 107, 0.22);
     }
 
+    /* Todas as seções visíveis imediatamente sem risco de travar em opacity: 0 */
     .reveal-section {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal-section.is-visible {
       opacity: 1;
       transform: translateY(0);
     }
 
-    /* Letreiro institucional contínuo no topo */
     @keyframes topMarquee {
       0% {
         transform: translate3d(0, 0, 0);
@@ -172,11 +166,12 @@ google-site-verification  <meta charset="UTF-8" />
 <body class="bg-petrol-dark text-sand-light font-sans antialiased selection:bg-gold selection:text-petrol-dark">
 
   <!-- =====================================================================
-       LETREIRO CONTÍNUO NO TOPO
+       TOPO FIXO: LETREIRO INSTITUCIONAL + BARRA DE NAVEGAÇÃO W1 CAPITAL | XP
        ===================================================================== -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-petrol-dark/95 backdrop-blur-md border-b border-gold/25">
-    <div class="marquee-wrapper bg-petrol-deep border-b border-gold/20 overflow-hidden py-1.5 select-none">
-      <div class="marquee-track text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-gold-light">
+  <header class="fixed top-0 inset-x-0 z-50">
+    <!-- Letreiro contínuo fino -->
+    <div class="marquee-wrapper bg-petrol-deep border-b border-white/10 overflow-hidden py-1 select-none">
+      <div class="marquee-track text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.14em] text-gold-light">
         <div class="flex items-center gap-6 px-3 whitespace-nowrap">
           <span>W1 Capital · G20 1º Lugar 2026 (Brazil Advisor Awards)</span>
           <span class="text-emerald-soft">&#9670;</span>
@@ -203,18 +198,241 @@ google-site-verification  <meta charset="UTF-8" />
         </div>
       </div>
     </div>
+
+    <!-- Barra Principal escura (#172628) estilo W1 Capital | XP -->
+    <div class="bg-[#172628]/95 backdrop-blur-md border-b border-white/10 shadow-petrol">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[76px] flex items-center justify-between gap-3">
+        <!-- Esquerda: Logotipo W1 Capital | XP -->
+        <a
+          href="#inicio"
+          class="inline-flex items-center shrink-0 group focus:outline-none"
+          aria-label="W1 Capital · XP Investimentos · Fabrícia Oliveira"
+        >
+          <svg
+            class="h-8 sm:h-9 w-auto"
+            viewBox="0 0 215 44"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="w1 Capital | XP"
+          >
+            <!-- Símbolo geométrico W1 -->
+            <path
+              d="M2 13.5H7.2L10.3 26.8L14.2 13.5H19.1L23 26.8L26.1 13.5H31.3L25.7 32.5H20.5L16.6 19.8L12.7 32.5H7.5L2 13.5Z"
+              fill="#F5F7F7"
+            />
+            <path
+              d="M34.5 13.5L41.8 9.5V32.5H36.6V16.6L34.5 17.8V13.5Z"
+              fill="#F5F7F7"
+            />
+
+            <!-- Texto "Capital" leve -->
+            <text
+              x="50"
+              y="31.5"
+              fill="#E6ECEC"
+              font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+              font-weight="300"
+              font-size="22.5"
+              letter-spacing="-0.3"
+            >
+              Capital
+            </text>
+
+            <!-- Linha divisória vertical -->
+            <line
+              x1="138"
+              y1="7"
+              x2="138"
+              y2="37"
+              stroke="#FFFFFF"
+              stroke-opacity="0.32"
+              stroke-width="1"
+            />
+
+            <!-- Ícone XP -->
+            <rect x="153" y="6" width="32" height="32" rx="6" fill="#F5F7F7" />
+            <text
+              x="181.5"
+              y="33.5"
+              text-anchor="end"
+              fill="#172628"
+              font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+              font-weight="800"
+              font-size="16"
+              letter-spacing="-0.8"
+            >
+              xp
+            </text>
+          </svg>
+        </a>
+
+        <!-- Centro (Desktop): Os 6 Títulos Numerados em Pílula Dourada -->
+        <nav
+          aria-label="Menu principal das seções"
+          class="hidden xl:flex items-center gap-1 bg-petrol-deep/85 border border-gold/30 rounded-full p-1"
+        >
+          <a
+            href="#assessoria"
+            data-nav-target="assessoria"
+            class="top-nav-link px-3.5 py-1.5 rounded-full text-[13px] font-bold whitespace-nowrap transition-all bg-gold text-petrol-dark"
+          >
+            <span class="nav-num text-petrol-dark mr-1">01</span>Assessoria
+          </a>
+          <a
+            href="#fases-jornada"
+            data-nav-target="fases-jornada"
+            class="top-nav-link px-3.5 py-1.5 rounded-full text-[13px] font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">02</span>Sua Fase
+          </a>
+          <a
+            href="#w1-xp"
+            data-nav-target="w1-xp"
+            class="top-nav-link px-3.5 py-1.5 rounded-full text-[13px] font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">03</span>W1 &amp; XP
+          </a>
+          <a
+            href="#modelos-fee"
+            data-nav-target="modelos-fee"
+            class="top-nav-link px-3.5 py-1.5 rounded-full text-[13px] font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">04</span>Fee-Based
+          </a>
+          <a
+            href="#planejador"
+            data-nav-target="planejador"
+            class="top-nav-link px-3.5 py-1.5 rounded-full text-[13px] font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">05</span>Planejador
+          </a>
+          <a
+            href="#s1nc-360"
+            data-nav-target="s1nc-360"
+            class="top-nav-link px-3.5 py-1.5 rounded-full text-[13px] font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">06</span>S1NC
+          </a>
+        </nav>
+
+        <!-- Direita: CTA Pílula Dourada "Falar com a Fabrícia" -->
+        <div class="flex items-center shrink-0">
+          <a
+            href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20meus%20investimentos."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-gold/15 hover:bg-gold text-gold-light hover:text-petrol-dark border border-gold/65 hover:border-gold font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full shadow-gold transition-all whitespace-nowrap group"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-accent group-hover:bg-petrol-dark transition-colors"></span>
+            <span>Falar com a Fabrícia</span>
+            <svg
+              class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+              viewBox="0 0 20 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 10H16M16 10L11 5M16 10L11 15"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sub-barra responsiva (Mobile e Tablet) com os 6 títulos numerados -->
+      <div class="xl:hidden border-t border-white/10 bg-petrol-deep/90 px-3 py-1.5">
+        <nav
+          id="mobile-top-nav-scroller"
+          aria-label="Navegação rápida das seções"
+          class="flex items-center justify-start sm:justify-center gap-1 overflow-x-auto no-scrollbar max-w-full"
+        >
+          <a
+            href="#assessoria"
+            data-nav-target="assessoria"
+            class="top-nav-link px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition-all bg-gold text-petrol-dark"
+          >
+            <span class="nav-num text-petrol-dark mr-1">01</span>Assessoria
+          </a>
+          <a
+            href="#fases-jornada"
+            data-nav-target="fases-jornada"
+            class="top-nav-link px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">02</span>Sua Fase
+          </a>
+          <a
+            href="#w1-xp"
+            data-nav-target="w1-xp"
+            class="top-nav-link px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">03</span>W1 &amp; XP
+          </a>
+          <a
+            href="#modelos-fee"
+            data-nav-target="modelos-fee"
+            class="top-nav-link px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">04</span>Fee-Based
+          </a>
+          <a
+            href="#planejador"
+            data-nav-target="planejador"
+            class="top-nav-link px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">05</span>Planejador
+          </a>
+          <a
+            href="#s1nc-360"
+            data-nav-target="s1nc-360"
+            class="top-nav-link px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
+          >
+            <span class="nav-num text-gold-light mr-1">06</span>S1NC
+          </a>
+        </nav>
+      </div>
+    </div>
   </header>
 
   <!-- =====================================================================
        INÍCIO / HERO DE BOAS-VINDAS
        ===================================================================== -->
-  <section id="inicio" class="hero-glow pt-16 pb-14 sm:pt-24 sm:pb-24 border-b border-petrol-border">
+  <section id="inicio" class="hero-glow pt-36 pb-14 sm:pt-40 xl:pt-36 sm:pb-24 border-b border-petrol-border">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-gold-light mb-3 sm:mb-4">
-          Fabrícia Oliveira · Assessoria de Investimentos
-        </p>
+      <!-- Identificação da Assessora & Selo G20 -->
+      <div class="mb-7 sm:mb-9 flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-petrol-border/70">
+        <div>
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-gold-light">
+            Fabrícia Oliveira · Assessoria de Investimentos
+          </p>
+          <p class="mt-0.5 text-xs text-sand-muted">
+            Atendimento presencial no Vila da Serra (MG) e online para todo o Brasil
+          </p>
+        </div>
 
+        <a
+          href="https://www.w1.com.br/w1-capital"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-3 bg-petrol-card/90 hover:border-gold/60 border border-gold/35 rounded-2xl px-4 py-2.5 shadow-petrol transition-all"
+          title="Acessar site oficial W1 Capital"
+        >
+          <span class="w-8 h-8 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center text-gold-light font-extrabold text-sm">
+            G20
+          </span>
+          <div class="text-left leading-tight">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-gold-light">W1 Capital · 1º Lugar 2026</span>
+            <span class="block text-[11px] font-medium text-sand-light/90">Brazil Advisor Awards · XP</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="max-w-3xl">
         <h1 class="font-editorial font-bold text-[32px] sm:text-5xl lg:text-[56px] text-white leading-[1.14]">
           Pare de deixar seu dinheiro parado ou rendendo menos do que deveria.
         </h1>
@@ -338,7 +556,6 @@ google-site-verification  <meta charset="UTF-8" />
         </p>
       </div>
 
-      <!-- Dica de deslize visível apenas no celular -->
       <div class="mt-6 flex lg:hidden items-center justify-between text-xs text-sand-muted">
         <span>Deslize para comparar as 3 fases &#8594;</span>
         <div class="flex items-center gap-1.5" id="fases-dots">
@@ -470,7 +687,7 @@ google-site-verification  <meta charset="UTF-8" />
             </p>
 
             <p class="mt-4 text-[15px] sm:text-[16px] text-sand-light/90 leading-[1.72]">
-              Atendimento estratégico próximo (presencial no Vila da Serra ou online) para preservar seu poder de compra, estruturar objetivos familiares e alinhar 100% os interesses na gestão.
+              Atendimento estratégico próximo (presencial no Vila da Serra ou online) para preservar seu poder de compra, estruturar objetivos familiares e alinhar 100% os interesses no acompanhamento.
             </p>
 
             <ul class="mt-5 space-y-2.5 text-sm text-sand-light/90 border-t border-petrol-border pt-4">
@@ -491,7 +708,7 @@ google-site-verification  <meta charset="UTF-8" />
 
           <div class="mt-6 pt-4">
             <a
-              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Tenho%20patrim%C3%B4nio%20acima%20de%20R%24%20300%20mil%20e%20gostaria%20de%20uma%20reuni%C3%A3o%20estrat%C3%A9gica%20sobre%20gest%C3%A3o%20e%20modelo%20Fee-Based."
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Tenho%20patrim%C3%B4nio%20acima%20de%20R%24%20300%20mil%20e%20gostaria%20de%20uma%20reuni%C3%A3o%20estrat%C3%A9gica%20sobre%20aloca%C3%A7%C3%A3o%20e%20modelo%20Fee-Based."
               target="_blank"
               rel="noopener noreferrer"
               class="w-full inline-flex items-center justify-center gap-2 bg-petrol-dark hover:border-gold/60 text-white font-bold text-sm px-5 py-3.5 rounded-xl border border-petrol-border transition-all"
@@ -519,21 +736,149 @@ google-site-verification  <meta charset="UTF-8" />
         </h2>
       </div>
 
-      <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="reveal-section bg-petrol-card rounded-2xl p-7 sm:p-8 gold-frame">
-          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">W1 Capital · G20 1º Lugar 2026</span>
-          <h3 class="mt-2 font-editorial font-bold text-2xl sm:text-3xl text-white">Atendimento humano e especializado</h3>
-          <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.75]">
-            A <strong class="text-white">W1 Capital</strong> é um escritório credenciado de assessoria de investimentos reconhecido como <strong class="text-white">1º Lugar G20 2026 no Brazil Advisor Awards</strong>, com atendimento presencial no <strong class="text-white">Vila da Serra</strong> (Alameda Oscar Niemeyer, 132 – Sala 201, Ed. Concórdia Corporate · Vale do Sereno, Nova Lima – MG) e atendimento digital para todo o Brasil.
-          </p>
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Coluna Esquerda: Os 2 Cards Institucionais -->
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="reveal-section bg-petrol-card rounded-2xl p-7 sm:p-8 gold-frame flex-1">
+            <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">W1 Capital · G20 1º Lugar 2026</span>
+            <h3 class="mt-2 font-editorial font-bold text-2xl sm:text-3xl text-white">Atendimento humano e especializado</h3>
+            <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.75]">
+              A <strong class="text-white">W1 Capital</strong> é um escritório credenciado de assessoria de investimentos reconhecido como <strong class="text-white">1º Lugar G20 2026 no Brazil Advisor Awards</strong>, com atendimento presencial no <strong class="text-white">Vila da Serra</strong> (Alameda Oscar Niemeyer, 132 – Sala 201, Ed. Concórdia Corporate · Vale do Sereno, Nova Lima – MG) e atendimento digital para todo o Brasil.
+            </p>
+            <a
+              href="https://www.w1.com.br/w1-capital"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-light hover:underline"
+            >
+              <span>Conheça a W1 Capital no site oficial</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+
+          <div class="reveal-section bg-petrol-card rounded-2xl p-7 sm:p-8 border border-petrol-border flex-1">
+            <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">XP Investimentos · Plataforma &amp; Custódia</span>
+            <h3 class="mt-2 font-editorial font-bold text-2xl sm:text-3xl text-white">Segurança e prateleira aberta</h3>
+            <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.75]">
+              A <strong class="text-white">XP Investimentos</strong> fornece toda a infraestrutura tecnológica, liquidação e guarda dos ativos. Sua conta é aberta diretamente na XP em seu CPF ou CNPJ, com total transparência e autonomia para acompanhar cada movimentação.
+            </p>
+          </div>
         </div>
 
-        <div class="reveal-section bg-petrol-card rounded-2xl p-7 sm:p-8 border border-petrol-border">
-          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">XP Investimentos · Plataforma &amp; Custódia</span>
-          <h3 class="mt-2 font-editorial font-bold text-2xl sm:text-3xl text-white">Segurança e prateleira aberta</h3>
-          <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.75]">
-            A <strong class="text-white">XP Investimentos</strong> fornece toda a infraestrutura tecnológica, liquidação e guarda dos ativos. Sua conta é aberta diretamente na XP em seu CPF ou CNPJ, com total transparência e autonomia para acompanhar cada movimentação.
-          </p>
+        <!-- Coluna Direita: Logo Oficial W1 | XP + G20 1º Lugar 2026 & App XP -->
+        <div class="lg:col-span-5 reveal-section flex flex-col gap-5 justify-between">
+          <div class="bg-[#172628] rounded-2xl p-6 border border-gold/40 shadow-petrol flex flex-col items-center justify-center">
+            <svg
+              class="w-full max-w-[310px] h-auto"
+              viewBox="0 0 320 154"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Logo oficial W1 Capital e XP Investimentos com selo G20 1º Lugar 2026 Brazil Advisor Awards"
+            >
+              <!-- Símbolo W1 -->
+              <path
+                d="M24 34H32.5L37.6 55.8L44 34H52L58.4 55.8L63.5 34H72L62.8 65H54.3L48 44.3L41.7 65H33.2L24 34Z"
+                fill="#F5F7F7"
+              />
+              <path
+                d="M77.2 34L89.2 27.5V65H80.7V39L77.2 41V34Z"
+                fill="#F5F7F7"
+              />
+              <text
+                x="101"
+                y="63.5"
+                fill="#E6ECEC"
+                font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+                font-weight="300"
+                font-size="35"
+                letter-spacing="-0.5"
+              >
+                Capital
+              </text>
+
+              <!-- Divisor -->
+              <line x1="224" y1="22" x2="224" y2="72" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.2" />
+
+              <!-- Box XP -->
+              <rect x="242" y="21" width="52" height="52" rx="10" fill="#F5F7F7" />
+              <text
+                x="288"
+                y="65.5"
+                text-anchor="end"
+                fill="#172628"
+                font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+                font-weight="800"
+                font-size="25.5"
+                letter-spacing="-1.2"
+              >
+                xp
+              </text>
+
+              <!-- Linha horizontal -->
+              <line x1="24" y1="90" x2="296" y2="90" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" />
+
+              <!-- Selo G20 1º Lugar 2026 -->
+              <rect x="30" y="103" width="36" height="36" rx="9" stroke="#D4AF37" stroke-width="1.6" fill="#D4AF37" fill-opacity="0.1" />
+              <path d="M42 127L54 115M54 115H45M54 115V124" stroke="#F0D06B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <text
+                x="78"
+                y="120"
+                fill="#FFFFFF"
+                font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+                font-weight="800"
+                font-size="16.5"
+                letter-spacing="0.4"
+              >
+                G20 · 1º LUGAR 2026
+              </text>
+              <text
+                x="78"
+                y="136"
+                fill="#F0D06B"
+                font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+                font-weight="600"
+                font-size="11.5"
+                letter-spacing="0.5"
+              >
+                Brazil Advisor Awards · XP
+              </text>
+            </svg>
+          </div>
+
+          <!-- Card Visual do App XP Investimentos -->
+          <div class="bg-petrol-card rounded-2xl p-4 border border-petrol-border shadow-petrol">
+            <div class="bg-[#E5E7EB] text-[#111827] rounded-xl p-5 overflow-hidden">
+              <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-lg bg-[#111827] text-white font-sans font-black text-base flex items-end justify-end p-1.5 tracking-tighter">
+                  xp
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-neutral-900/10 text-neutral-800 text-[10px] font-bold uppercase tracking-wider">
+                  Custódia CPF / CNPJ
+                </span>
+              </div>
+              <h4 class="mt-3 font-sans font-black text-xl tracking-tight text-[#111827]">
+                NOVO APP XP
+              </h4>
+              <p class="mt-0.5 text-xs font-semibold text-neutral-700 leading-snug">
+                Simples, fácil de usar e eficiente. A experiência XP na sua melhor versão.
+              </p>
+              <div class="mt-4 bg-[#18181B] rounded-t-2xl p-2 pb-0 mx-auto max-w-[260px]">
+                <div class="bg-white rounded-t-xl p-3.5 text-left">
+                  <span class="block text-[9px] text-neutral-500">Total investido + conta investimento</span>
+                  <p class="mt-0.5 font-sans font-extrabold text-base text-neutral-900">R$ 350.000,00</p>
+                  <div class="mt-2.5 flex gap-1.5">
+                    <span class="px-2.5 py-0.5 rounded-full bg-[#FFC709] text-black font-bold text-[9px]">Investir</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-[#FEF3C7] text-amber-900 font-semibold text-[9px]">Resgatar</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="mt-2.5 px-1 text-xs text-sand-muted text-center leading-relaxed">
+              Acompanhe seu saldo, rentabilidade e movimentações diretamente no aplicativo da <strong class="text-white">XP Investimentos</strong>.
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -704,7 +1049,6 @@ google-site-verification  <meta charset="UTF-8" />
       </div>
 
       <div class="reveal-section mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-        <!-- Controles do Simulador -->
         <div class="lg:col-span-7 bg-petrol-card rounded-2xl p-6 sm:p-8 border border-petrol-border space-y-6">
           <div>
             <span class="block text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light mb-3">
@@ -728,7 +1072,6 @@ google-site-verification  <meta charset="UTF-8" />
             </div>
           </div>
 
-          <!-- Patrimônio Atual -->
           <div>
             <div class="flex justify-between items-baseline gap-2 mb-2">
               <label for="input-patrimonio-atual" class="text-sm font-semibold text-sand-light">
@@ -747,7 +1090,6 @@ google-site-verification  <meta charset="UTF-8" />
             />
           </div>
 
-          <!-- Meta Alvo (Modo Meta) -->
           <div id="grupo-meta-alvo">
             <div class="flex justify-between items-baseline gap-2 mb-2">
               <label for="input-meta-alvo" class="text-sm font-semibold text-sand-light">
@@ -766,7 +1108,6 @@ google-site-verification  <meta charset="UTF-8" />
             />
           </div>
 
-          <!-- Aporte Mensal (Modo Projeção) -->
           <div id="grupo-aporte-mensal" class="hidden">
             <div class="flex justify-between items-baseline gap-2 mb-2">
               <label for="input-aporte-mensal" class="text-sm font-semibold text-sand-light">
@@ -785,7 +1126,6 @@ google-site-verification  <meta charset="UTF-8" />
             />
           </div>
 
-          <!-- Prazo em Anos -->
           <div>
             <div class="flex justify-between items-baseline gap-2 mb-2">
               <label for="input-prazo-anos" class="text-sm font-semibold text-sand-light">
@@ -804,7 +1144,6 @@ google-site-verification  <meta charset="UTF-8" />
             />
           </div>
 
-          <!-- Taxa Anual Hipotética -->
           <div>
             <div class="flex justify-between items-baseline gap-2 mb-2">
               <label for="input-taxa-anual" class="text-sm font-semibold text-sand-light">
@@ -823,19 +1162,18 @@ google-site-verification  <meta charset="UTF-8" />
             />
             <div class="mt-3 flex flex-wrap gap-2">
               <button type="button" data-taxa="8" class="taxa-preset-btn px-3 py-1.5 rounded-lg border text-xs font-bold bg-petrol-dark text-sand-light border-petrol-border transition-all">
-                Conservador · 8,0% a.a.
+                Cenário 1 · 8,0% a.a.
               </button>
               <button type="button" data-taxa="10" class="taxa-preset-btn px-3 py-1.5 rounded-lg border text-xs font-bold bg-gold text-petrol-dark border-gold transition-all">
-                Moderado · 10,0% a.a.
+                Cenário 2 · 10,0% a.a.
               </button>
               <button type="button" data-taxa="12" class="taxa-preset-btn px-3 py-1.5 rounded-lg border text-xs font-bold bg-petrol-dark text-sand-light border-petrol-border transition-all">
-                Arrojado · 12,0% a.a.
+                Cenário 3 · 12,0% a.a.
               </button>
             </div>
           </div>
         </div>
 
-        <!-- Resultado da Simulação -->
         <div class="lg:col-span-5 bg-petrol-card rounded-2xl p-6 sm:p-8 gold-frame flex flex-col justify-between">
           <div>
             <span id="resultado-principal-label" class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">
@@ -878,7 +1216,6 @@ google-site-verification  <meta charset="UTF-8" />
         </div>
       </div>
 
-      <!-- Ponte estratégica do Planejador para o S1NC -->
       <div class="reveal-section mt-8 bg-petrol-card/90 rounded-2xl p-5 sm:p-6 border border-emerald-accent/35 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div class="flex items-start sm:items-center gap-3.5">
           <span class="w-10 h-10 rounded-xl bg-emerald-accent/15 border border-emerald-accent/40 text-emerald-soft font-extrabold text-sm flex items-center justify-center shrink-0">
@@ -910,7 +1247,6 @@ google-site-verification  <meta charset="UTF-8" />
   <section id="s1nc-360" class="py-16 sm:py-24 bg-petrol-dark border-b border-petrol-border">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <!-- Coluna Esquerda: Benefícios Estratégicos + Botões de Tela + CTA -->
         <div class="lg:col-span-5 reveal-section">
           <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-emerald-soft">
             06 · Tecnologia W1 · App S1NC 360
@@ -922,7 +1258,6 @@ google-site-verification  <meta charset="UTF-8" />
             Não basta investir bem se o dinheiro escapa no dia a dia. O <strong class="text-white">S1NC</strong> conecta suas contas e cartões via <strong class="text-white">Open Finance</strong> para transformar o controle financeiro em uma ferramenta visual simples e automática.
           </p>
 
-          <!-- Seletor de Telas Reais do S1NC -->
           <div class="mt-6 space-y-2.5" id="s1nc-screen-tabs">
             <button
               type="button"
@@ -956,7 +1291,7 @@ google-site-verification  <meta charset="UTF-8" />
               class="s1nc-tab-btn w-full text-left p-4 rounded-xl border transition-all bg-petrol-card/50 border-petrol-border hover:border-gold/50"
             >
               <div class="flex items-center justify-between">
-                <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-soft">03 · Visão 360°</span>
+                <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">03 · Visão 360°</span>
                 <span class="text-xs font-semibold text-sand-muted">Ver tela &#8594;</span>
               </div>
               <p class="mt-1 font-bold text-white text-base">Patrimônio e investimentos consolidados</p>
@@ -986,10 +1321,8 @@ google-site-verification  <meta charset="UTF-8" />
           </div>
         </div>
 
-        <!-- Coluna Direita: Mockup Visual Interativo da Interface do S1NC -->
         <div class="lg:col-span-7 reveal-section">
           <div class="bg-[#081518] rounded-3xl p-4 sm:p-6 border border-petrol-border shadow-petrol relative overflow-hidden">
-            <!-- Barra Superior do Mockup (Browser / App Frame) -->
             <div class="flex items-center justify-between pb-4 mb-4 border-b border-petrol-border/80">
               <div class="flex items-center gap-2">
                 <span class="w-3 h-3 rounded-full bg-[#F47768]/80"></span>
@@ -1016,7 +1349,6 @@ google-site-verification  <meta charset="UTF-8" />
                 </span>
               </div>
 
-              <!-- Resumo de Receita x Gastos x Sobra -->
               <div class="mt-4 grid grid-cols-3 gap-3">
                 <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
                   <span class="block text-[11px] font-semibold text-slate-500">Receita mensal</span>
@@ -1032,7 +1364,6 @@ google-site-verification  <meta charset="UTF-8" />
                 </div>
               </div>
 
-              <!-- Barras de Progresso do App -->
               <div class="mt-5 space-y-4">
                 <div>
                   <div class="flex justify-between text-xs font-bold text-slate-700 mb-1.5">
@@ -1138,7 +1469,7 @@ google-site-verification  <meta charset="UTF-8" />
               </div>
 
               <p class="mt-3 text-[11px] text-slate-500">
-                * Telas ilustrativas da interface do aplicativo S1NC (valores fictícios para demonstração).
+                Telas ilustrativas da interface do aplicativo S1NC (valores fictícios para demonstração).
               </p>
             </div>
           </div>
@@ -1206,29 +1537,217 @@ google-site-verification  <meta charset="UTF-8" />
   </section>
 
   <!-- =====================================================================
-       RODAPÉ INSTITUCIONAL & COMPLIANCE CVM / ANCORD
+       08 · GOVERNANÇA, REGRAS DA CVM (RES. 178/23) & OUVIDORIA OFICIAL
        ===================================================================== -->
-  <footer class="bg-petrol-deep pt-14 pb-32 sm:pb-28 text-sand-muted">
+  <section id="governanca-cvm" class="py-16 sm:py-24 bg-petrol-dark border-b border-petrol-border">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-petrol-border">
-        <div>
-          <p class="font-editorial font-bold text-xl text-white">Fabrícia Oliveira</p>
-          <p class="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-gold-light">
-            Assessoria de Investimentos
-          </p>
-          <p class="mt-3 text-sm leading-[1.68]">
-            Atendimento acolhedor e transparente vinculado à <strong class="text-white">W1 Capital</strong> (G20 1º Lugar 2026) e à <strong class="text-white">XP Investimentos</strong>.
+      <div class="reveal-section max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-gold-light">
+          08 · Segurança Regulatória &amp; Governança
+        </span>
+        <h2 class="mt-2 font-editorial font-bold text-3xl sm:text-4xl text-white leading-tight">
+          Regras da CVM, proteção ao investidor e canais oficiais de Ouvidoria.
+        </h2>
+        <p class="mt-4 text-[16px] sm:text-[17px] text-sand-light/90 leading-[1.72]">
+          Transparência é compromisso regulatório. Confira as normas da <strong class="text-white">Comissão de Valores Mobiliários (CVM)</strong> e da <strong class="text-white">ANCORD</strong> que regem nossa atuação, além dos canais diretos da <strong class="text-white">W1 Capital</strong> e da <strong class="text-white">Ouvidoria XP Investimentos</strong>.
+        </p>
+      </div>
+
+      <!-- Grade das 3 Regras Essenciais da CVM -->
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 reveal-section">
+        <div class="bg-petrol-card rounded-2xl p-6 sm:p-7 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">Resolução CVM nº 178/23</span>
+          <h3 class="mt-2 font-editorial font-bold text-xl sm:text-2xl text-white">Registro &amp; Vínculo Institucional</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-sand-light/90 leading-[1.7]">
+            A <strong class="text-white">W1 CAPITAL ASSESSOR DE INVESTIMENTO LTDA.</strong> (CNPJ: <strong class="text-white">32.512.968/0001-93</strong>) é devidamente registrada na CVM e credenciada pela ANCORD, mantendo contrato de distribuição de produtos financeiros com a <strong class="text-white">XP Investimentos CCTVM S.A.</strong>
           </p>
         </div>
 
+        <div class="bg-petrol-card rounded-2xl p-6 sm:p-7 gold-frame">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-emerald-soft">Vedações Legais &amp; Proteção</span>
+          <h3 class="mt-2 font-editorial font-bold text-xl sm:text-2xl text-white">Segurança e Autonomia do Cliente</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-sand-light/90 leading-[1.7]">
+            Conforme a legislação da CVM, o Assessor de Investimento <strong class="text-white">não administra nem gere patrimônio</strong>, não recebe nem movimenta recursos diretamente (toda ordem exige sua autorização expressa na XP) e <strong class="text-white">não garante rentabilidade futura</strong>.
+          </p>
+        </div>
+
+        <div class="bg-petrol-card rounded-2xl p-6 sm:p-7 border border-petrol-border">
+          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">Resoluções CVM 178 &amp; CVM 30</span>
+          <h3 class="mt-2 font-editorial font-bold text-xl sm:text-2xl text-white">Suitability &amp; Extrato Transparente</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-sand-light/90 leading-[1.7]">
+            Toda recomendação respeita obrigatoriamente a análise prévia do seu perfil de investidor (<em>suitability</em>) e horizonte de prazo, com entrega do <strong class="text-white">relatório trimestral transparente</strong> sobre a remuneração nos modelos Fee-Based, Fee Fixo ou Tradicional.
+          </p>
+        </div>
+      </div>
+
+      <!-- Painel Consolidado de Contatos Oficiais, Diretor Responsável e Ouvidoria -->
+      <div class="mt-8 bg-petrol-card/90 rounded-2xl p-6 sm:p-8 border border-gold/35 shadow-petrol reveal-section">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
+          <!-- Bloco 1: Atendimento W1 Capital -->
+          <div class="space-y-2">
+            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.14em] text-gold-light">
+              Canal Oficial · W1 Capital
+            </span>
+            <p class="font-bold text-white text-base">Atendimento &amp; Suporte W1</p>
+            <p class="text-sand-light/90 leading-relaxed">
+              Tel. e WhatsApp:<br />
+              <strong class="text-white">+55 (11) 4301-7007</strong><br />
+              <span class="text-xs text-sand-muted">Seg. a sex. (exceto feriados), 9h às 18h</span>
+            </p>
+            <div class="pt-1 flex flex-col gap-1 text-xs">
+              <a
+                href="https://www.w1.com.br/w1-capital"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-gold-light font-semibold hover:underline"
+              >
+                www.w1.com.br/w1-capital &#8599;
+              </a>
+              <a
+                href="https://www.w1.com.br/atendimento"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-gold-light font-semibold hover:underline"
+              >
+                Portal: w1.com.br/atendimento &#8599;
+              </a>
+            </div>
+          </div>
+
+          <!-- Bloco 2: Ouvidoria XP Investimentos -->
+          <div class="space-y-2 border-t sm:border-t-0 sm:border-l border-petrol-border pt-4 sm:pt-0 sm:pl-6">
+            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.14em] text-emerald-soft">
+              Ouvidoria · Instituição Intermediária
+            </span>
+            <p class="font-bold text-white text-base">Ouvidoria XP Investimentos</p>
+            <p class="text-sand-light/90 leading-relaxed">
+              Canal oficial para reclamações, elogios ou sugestões sobre produtos e plataforma:<br />
+              <strong class="text-white text-base">0800 722 3730</strong>
+            </p>
+          </div>
+
+          <!-- Bloco 3: Diretor Responsável CVM 178 -->
+          <div class="space-y-2 border-t lg:border-t-0 lg:border-l border-petrol-border pt-4 lg:pt-0 lg:pl-6">
+            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.14em] text-gold-light">
+              Compliance · Res. CVM 178/23
+            </span>
+            <p class="font-bold text-white text-base">Diretor Responsável W1</p>
+            <p class="text-sand-light/90 leading-relaxed">
+              <strong class="text-white">Caio Fernando de Carvalho Tonet</strong><br />
+              <a href="mailto:caio.tonet@w1capital.com.br" class="text-gold-light hover:underline break-all">
+                caio.tonet@w1capital.com.br
+              </a><br />
+              <span class="text-xs text-sand-light">Tel.: +55 11 97720-0032</span>
+            </p>
+          </div>
+
+          <!-- Bloco 4: Assessora Responsável -->
+          <div class="space-y-2 border-t lg:border-t-0 lg:border-l border-petrol-border pt-4 lg:pt-0 lg:pl-6">
+            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.14em] text-emerald-soft">
+              Atendimento Personalizado
+            </span>
+            <p class="font-bold text-white text-base">Fabrícia Oliveira</p>
+            <p class="text-sand-light/90 leading-relaxed">
+              WhatsApp Direto: <strong class="text-white">(31) 99482-8567</strong><br />
+              <span class="text-xs text-sand-muted">Alameda Oscar Niemeyer, 132 – Sala 201, Vila da Serra, Nova Lima – MG</span>
+            </p>
+            <a
+              href="https://wa.me/5531994828567?text=Ol%C3%A1%2C%20Fabr%C3%ADcia!%20Gostaria%20de%20falar%20com%20voc%C3%AA%20sobre%20meus%20investimentos."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-1 inline-flex items-center gap-1.5 text-xs font-bold text-gold-light hover:underline"
+            >
+              <span>Falar com a Fabrícia no WhatsApp</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       RODAPÉ INSTITUCIONAL, CANAIS OFICIAIS W1, OUVIDORIA XP & COMPLIANCE
+       ===================================================================== -->
+  <footer class="bg-petrol-deep pt-14 pb-24 text-sand-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Bloco Superior do Rodapé com Logo Oficial W1 Capital | XP -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-10 border-b border-petrol-border">
+        <div>
+          <p class="font-editorial font-bold text-2xl text-white">Fabrícia Oliveira</p>
+          <p class="mt-0.5 text-xs font-bold uppercase tracking-[0.14em] text-gold-light">
+            Assessoria de Investimentos · W1 Capital &amp; XP Investimentos
+          </p>
+        </div>
+
+        <a
+          href="https://www.w1.com.br/w1-capital"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-4 bg-[#172628] hover:bg-[#1D3033] border border-white/15 rounded-2xl px-4 py-3 shadow-petrol self-start sm:self-auto transition-all"
+          title="Site oficial W1 Capital"
+        >
+          <svg
+            class="h-9 w-auto shrink-0"
+            viewBox="0 0 215 44"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="w1 Capital | XP"
+          >
+            <path
+              d="M2 13.5H7.2L10.3 26.8L14.2 13.5H19.1L23 26.8L26.1 13.5H31.3L25.7 32.5H20.5L16.6 19.8L12.7 32.5H7.5L2 13.5Z"
+              fill="#F5F7F7"
+            />
+            <path
+              d="M34.5 13.5L41.8 9.5V32.5H36.6V16.6L34.5 17.8V13.5Z"
+              fill="#F5F7F7"
+            />
+            <text
+              x="50"
+              y="31.5"
+              fill="#E6ECEC"
+              font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+              font-weight="300"
+              font-size="22.5"
+              letter-spacing="-0.3"
+            >
+              Capital
+            </text>
+            <line x1="138" y1="7" x2="138" y2="37" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1" />
+            <rect x="153" y="6" width="32" height="32" rx="6" fill="#F5F7F7" />
+            <text
+              x="181.5"
+              y="33.5"
+              text-anchor="end"
+              fill="#172628"
+              font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+              font-weight="800"
+              font-size="16"
+              letter-spacing="-0.8"
+            >
+              xp
+            </text>
+          </svg>
+          <div class="pl-2 border-l border-white/15 text-left leading-tight">
+            <span class="block font-sans font-extrabold text-xs text-white">G20 · 1º LUGAR 2026</span>
+            <span class="block text-[10px] text-gold-light font-semibold mt-0.5">w1.com.br/w1-capital &#8599;</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Colunas de Navegação, Endereço, Atendimento Direto e Canais Oficiais / Ouvidoria -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-10 border-b border-petrol-border">
         <div>
           <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-white">Navegação Rápida</p>
           <ul class="mt-3 space-y-2 text-sm">
             <li><a href="#assessoria" class="hover:text-gold-light transition-colors">01 · Para que serve a assessoria</a></li>
             <li><a href="#fases-jornada" class="hover:text-gold-light transition-colors">02 · Fases da jornada</a></li>
+            <li><a href="#w1-xp" class="hover:text-gold-light transition-colors">03 · W1 Capital &amp; XP</a></li>
             <li><a href="#modelos-fee" class="hover:text-gold-light transition-colors">04 · Modelos Fee-Based &amp; Fee Fixo</a></li>
             <li><a href="#planejador" class="hover:text-gold-light transition-colors">05 · Planejador de aportes</a></li>
             <li><a href="#s1nc-360" class="hover:text-gold-light transition-colors">06 · App S1NC 360</a></li>
+            <li><a href="#governanca-cvm" class="hover:text-gold-light transition-colors">08 · Regras CVM &amp; Ouvidoria</a></li>
           </ul>
         </div>
 
@@ -1250,9 +1769,10 @@ google-site-verification  <meta charset="UTF-8" />
         </div>
 
         <div>
-          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-white">Contato Direto</p>
+          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-white">Atendimento Direto</p>
           <p class="mt-3 text-sm leading-[1.68]">
-            WhatsApp: <strong class="text-white">(31) 99482-8567</strong><br />
+            WhatsApp Fabrícia Oliveira:<br />
+            <strong class="text-white">(31) 99482-8567</strong><br />
             Atendimento presencial e online para todo o Brasil.
           </p>
           <a
@@ -1265,11 +1785,43 @@ google-site-verification  <meta charset="UTF-8" />
             <span aria-hidden="true">&#8599;</span>
           </a>
         </div>
+
+        <!-- Coluna 4: Canais Oficiais W1 Capital & Ouvidoria XP -->
+        <div class="bg-petrol-card/80 rounded-2xl p-4 border border-petrol-border">
+          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-gold-light">
+            Canais Oficiais &amp; Ouvidoria
+          </p>
+          <div class="mt-2.5 space-y-2.5 text-xs leading-[1.62]">
+            <div>
+              <span class="block font-bold text-white">Atendimento W1 Capital:</span>
+              <span class="block text-sand-light">Telefone e WhatsApp: <strong class="text-white">+55 (11) 4301-7007</strong></span>
+              <span class="block text-[11px] text-sand-muted">Segunda a sexta-feira (exceto feriados), das 9h às 18h</span>
+              <a
+                href="https://www.w1.com.br/w1-capital"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-gold-light font-semibold hover:underline"
+              >
+                www.w1.com.br/w1-capital &#8599;
+              </a>
+            </div>
+            <div class="pt-2 border-t border-petrol-border/70">
+              <span class="block font-bold text-white">Ouvidoria XP Investimentos:</span>
+              <span class="block text-sand-light font-semibold">0800 722 3730</span>
+              <span class="block text-[11px] text-sand-muted">Canal oficial para reclamações</span>
+            </div>
+            <div class="pt-2 border-t border-petrol-border/70 text-[11px] text-sand-muted">
+              <span class="block font-bold text-sand-light">Diretor responsável:</span>
+              <span>Caio Fernando de Carvalho Tonet</span><br />
+              <span>caio.tonet@w1capital.com.br · +55 11 97720-0032</span>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="pt-8 space-y-3 text-xs text-sand-muted/85 leading-[1.65]">
         <p>
-          <strong class="text-sand-light">Aviso Regulatório (CVM &amp; ANCORD):</strong> A W1 Capital é uma sociedade de assessores de investimento devidamente registrada na Comissão de Valores Mobiliários (CVM) e credenciada pela ANCORD, atuando como preposta da XP Investimentos CCTVM S.A., nos termos da Resolução CVM nº 178/2023.
+          <strong class="text-sand-light">Aviso Regulatório (CVM &amp; ANCORD):</strong> A <strong class="text-sand-light">W1 CAPITAL ASSESSOR DE INVESTIMENTO LTDA.</strong>, inscrita sob o CNPJ: 32512968000193, é uma empresa de Assessoria de Investimento devidamente registrada na Comissão de Valores Mobiliários na forma da Resolução CVM 178/23 (&ldquo;Sociedade&rdquo;), que mantém contrato de distribuição de produtos financeiros com a XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A. (&ldquo;XP&rdquo;) e pode, por conta e ordem dos seus clientes, operar no mercado de capitais segundo a legislação vigente. Na forma da legislação da CVM, o Assessor de Investimento não pode administrar ou gerir o patrimônio de investidores. Para informações e dúvidas sobre produtos, contate seu assessor de investimentos. Para reclamações, contate a Ouvidoria da XP pelo telefone 0800 722 3730.
         </p>
         <p>
           As simulações apresentadas nesta página têm caráter exclusivamente educativo e ilustrativo, não constituindo promessa ou garantia de rentabilidade futura. Toda recomendação de alocação depende da análise prévia do perfil de investidor (<em>suitability</em>), objetivos e horizonte de investimento de cada cliente.
@@ -1279,67 +1831,11 @@ google-site-verification  <meta charset="UTF-8" />
   </footer>
 
   <!-- =====================================================================
-       ABA FLUTUANTE DE NAVEGAÇÃO RÁPIDA (ITENS 01 A 06)
-       ===================================================================== -->
-  <nav
-    aria-label="Navegação rápida entre as seções 01 a 06"
-    class="fixed bottom-2.5 sm:bottom-4 inset-x-0 z-40 px-2 sm:px-3 pointer-events-none flex justify-center"
-  >
-    <div
-      id="floating-nav-scroller"
-      class="pointer-events-auto inline-flex items-center gap-1 sm:gap-1.5 bg-petrol-deep/95 backdrop-blur-md border border-gold/40 rounded-full p-1 sm:p-1.5 shadow-petrol max-w-full overflow-x-auto no-scrollbar"
-    >
-      <a
-        href="#assessoria"
-        data-nav-target="assessoria"
-        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
-      >
-        <span class="text-gold-light mr-1">01</span>Assessoria
-      </a>
-      <a
-        href="#fases-jornada"
-        data-nav-target="fases-jornada"
-        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
-      >
-        <span class="text-gold-light mr-1">02</span>Sua Fase
-      </a>
-      <a
-        href="#w1-xp"
-        data-nav-target="w1-xp"
-        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
-      >
-        <span class="text-gold-light mr-1">03</span>W1 &amp; XP
-      </a>
-      <a
-        href="#modelos-fee"
-        data-nav-target="modelos-fee"
-        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
-      >
-        <span class="text-gold-light mr-1">04</span>Fee-Based
-      </a>
-      <a
-        href="#planejador"
-        data-nav-target="planejador"
-        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
-      >
-        <span class="text-gold-light mr-1">05</span>Planejador
-      </a>
-      <a
-        href="#s1nc-360"
-        data-nav-target="s1nc-360"
-        class="floating-nav-link px-2.5 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all text-sand-light hover:text-gold-light"
-      >
-        <span class="text-gold-light mr-1">06</span>S1NC
-      </a>
-    </div>
-  </nav>
-
-  <!-- =====================================================================
-       BOTÃO ESTRATÉGICO FLUTUANTE DE WHATSAPP (ACOMPANHA A ROLAGEM)
+       BOTÃO ESTRATÉGICO FLUTUANTE DE WHATSAPP (CANTO INFERIOR DIREITO)
        ===================================================================== -->
   <div
     id="floating-wa-container"
-    class="fixed bottom-[4.25rem] sm:bottom-20 right-3 sm:right-6 z-40 flex flex-col items-end gap-2 max-w-[calc(100vw-1.5rem)]"
+    class="fixed bottom-4 sm:bottom-6 right-3 sm:right-6 z-40 flex flex-col items-end gap-2 max-w-[calc(100vw-1.5rem)]"
   >
     <div
       id="floating-wa-nudge"
@@ -1379,7 +1875,7 @@ google-site-verification  <meta charset="UTF-8" />
   </div>
 
   <!-- =====================================================================
-       SCRIPT: CONFIGURAÇÃO, PLANEJADOR, CARROSSEL & WHATSAPP
+       SCRIPT: CONFIGURAÇÃO, PLANEJADOR, CARROSSEL, MENU TOPO & WHATSAPP
        ===================================================================== -->
   <script>
     const CONFIG = {
@@ -1388,9 +1884,6 @@ google-site-verification  <meta charset="UTF-8" />
     };
 
     document.addEventListener('DOMContentLoaded', () => {
-      // -------------------------------------------------------------------
-      // 1. PLANEJADOR INTERATIVO DE APORTE & METAS
-      // -------------------------------------------------------------------
       const modoBtns = document.querySelectorAll('.modo-btn');
       const grupoMetaAlvo = document.getElementById('grupo-meta-alvo');
       const grupoAporteMensal = document.getElementById('grupo-aporte-mensal');
@@ -1570,9 +2063,7 @@ google-site-verification  <meta charset="UTF-8" />
 
       calcularSimulacao();
 
-      // -------------------------------------------------------------------
-      // 2. INDICADORES DO CARROSSEL DE FASES NO CELULAR
-      // -------------------------------------------------------------------
+      // Carrossel mobile de Fases
       const fasesCarousel = document.getElementById('fases-carousel');
       const fasesDots = document.querySelectorAll('#fases-dots span');
 
@@ -1599,122 +2090,23 @@ google-site-verification  <meta charset="UTF-8" />
         );
       }
 
-      // -------------------------------------------------------------------
-      // 3. REVELAÇÃO SUAVE DE SEÇÕES
-      // -------------------------------------------------------------------
-      const sections = document.querySelectorAll('.reveal-section');
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(
-          (entries, obs) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                obs.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
-        );
-
-        sections.forEach((sec) => observer.observe(sec));
-      } else {
-        sections.forEach((sec) => sec.classList.add('is-visible'));
-      }
-
-      // -------------------------------------------------------------------
-      // 4. ABA FLUTUANTE (01 A 06) + WHATSAPP CONTEXTUAL
-      // -------------------------------------------------------------------
-      const floatingLinks = document.querySelectorAll('.floating-nav-link');
-      const trackedIds = ['assessoria', 'fases-jornada', 'w1-xp', 'modelos-fee', 'planejador', 's1nc-360', 'faq'];
+      // Destaque ativo nos 6 links numerados do topo conforme a rolagem
+      const topNavLinks = document.querySelectorAll('.top-nav-link');
+      const trackedIds = ['assessoria', 'fases-jornada', 'w1-xp', 'modelos-fee', 'planejador', 's1nc-360'];
       const trackedSections = trackedIds
         .map((id) => document.getElementById(id))
         .filter(Boolean);
 
-      const floatingWaBtn = document.getElementById('floating-wa-btn');
-      const floatingWaCtaLabel = document.getElementById('floating-wa-cta-label');
-      const floatingWaNudge = document.getElementById('floating-wa-nudge');
-      const floatingWaNudgeText = document.getElementById('floating-wa-nudge-text');
-      const floatingWaCloseNudge = document.getElementById('floating-wa-close-nudge');
-      let nudgeDismissed = false;
-
-      if (floatingWaCloseNudge && floatingWaNudge) {
-        floatingWaCloseNudge.addEventListener('click', () => {
-          nudgeDismissed = true;
-          floatingWaNudge.classList.add('hidden');
-        });
-      }
-
-      const contextualWaMap = {
-        inicio: {
-          nudge: 'Quer fazer seu dinheiro render melhor? <strong class="text-white">Chame no WhatsApp</strong>',
-          cta: 'Falar com Fabrícia',
-          msg: 'Olá, Fabrícia! Vi sua página e quero entender como organizar e fazer meus investimentos renderem melhor.',
-        },
-        assessoria: {
-          nudge: 'Quer um diagnóstico gratuito da sua carteira? <strong class="text-white">Clique aqui</strong>',
-          cta: 'Pedir diagnóstico',
-          msg: 'Olá, Fabrícia! Gostaria de conversar sobre como funciona o diagnóstico da minha carteira de investimentos.',
-        },
-        'fases-jornada': {
-          nudge: 'Identificou sua fase patrimonial? <strong class="text-white">Vamos traçar seu plano</strong>',
-          cta: 'Falar sobre minha fase',
-          msg: 'Olá, Fabrícia! Vi as fases da jornada na sua página e quero conversar sobre o melhor plano para o meu patrimônio atual.',
-        },
-        'w1-xp': {
-          nudge: 'Atendimento W1 Vila da Serra ou online · <strong class="text-white">Agende</strong>',
-          cta: 'Agendar conversa',
-          msg: 'Olá, Fabrícia! Vi sobre a estrutura da W1 Capital e XP Investimentos e gostaria de agendar uma conversa.',
-        },
-        'modelos-fee': {
-          nudge: 'Fee-Based, Fee Fixo ou Tradicional? <strong class="text-white">Descubra o melhor</strong>',
-          cta: 'Comparar modelos',
-          msg: 'Olá, Fabrícia! Quero comparar os modelos Fee-Based, Fee Fixo e Tradicional para descobrir qual é melhor no meu caso.',
-        },
-        planejador: {
-          nudge: 'Gostou da simulação? <strong class="text-white">Valide seu plano agora</strong>',
-          cta: 'Validar simulação',
-          msg: 'Olá, Fabrícia! Usei o planejador da sua página e quero validar o melhor caminho para atingir minha meta.',
-        },
-        's1nc-360': {
-          nudge: 'Quer organizar suas finanças em 360°? <strong class="text-white">Fale comigo</strong>',
-          cta: 'Organizar finanças',
-          msg: 'Olá, Fabrícia! Vi sobre o planejamento financeiro 360 e gostaria de saber como funciona o acompanhamento.',
-        },
-        faq: {
-          nudge: 'Ficou alguma dúvida? <strong class="text-white">Respondo agora</strong>',
-          cta: 'Tirar minha dúvida',
-          msg: 'Olá, Fabrícia! Li as perguntas frequentes na sua página e gostaria de tirar uma dúvida rápida.',
-        },
-      };
-
-      const updateContextualWhatsApp = (sectionKey) => {
-        const key = contextualWaMap[sectionKey] ? sectionKey : 'inicio';
-        const data = contextualWaMap[key];
-        if (floatingWaCtaLabel) floatingWaCtaLabel.textContent = data.cta;
-        if (floatingWaNudgeText && !nudgeDismissed) floatingWaNudgeText.innerHTML = data.nudge;
-        if (floatingWaBtn) {
-          floatingWaBtn.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(data.msg)}`;
-        }
-      };
-
-      const setActiveFloatingLink = (activeId) => {
-        const navIds = ['assessoria', 'fases-jornada', 'w1-xp', 'modelos-fee', 'planejador', 's1nc-360'];
-        const navActiveId = navIds.includes(activeId) ? activeId : null;
-        const navScroller = document.getElementById('floating-nav-scroller');
-
-        floatingLinks.forEach((link) => {
-          const isMatch = link.getAttribute('data-nav-target') === navActiveId;
-          const numSpan = link.querySelector('span');
-          if (isMatch) {
+      const setActiveNav = (activeId) => {
+        topNavLinks.forEach((link) => {
+          const target = link.getAttribute('data-nav-target');
+          const numSpan = link.querySelector('.nav-num');
+          if (target === activeId) {
             link.classList.remove('text-sand-light', 'hover:text-gold-light');
             link.classList.add('bg-gold', 'text-petrol-dark');
             if (numSpan) {
               numSpan.classList.remove('text-gold-light');
               numSpan.classList.add('text-petrol-dark');
-            }
-            if (navScroller && navScroller.scrollWidth > navScroller.clientWidth) {
-              const targetLeft = link.offsetLeft - navScroller.clientWidth / 2 + link.offsetWidth / 2;
-              navScroller.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
             }
           } else {
             link.classList.remove('bg-gold', 'text-petrol-dark');
@@ -1727,52 +2119,114 @@ google-site-verification  <meta charset="UTF-8" />
         });
       };
 
-      const updateActiveSectionOnScroll = () => {
-        const scrollPosition = window.scrollY + window.innerHeight * 0.35;
-        let currentActive = 'inicio';
+      const nudgeEl = document.getElementById('floating-wa-nudge');
+      const nudgeTextEl = document.getElementById('floating-wa-nudge-text');
+      const closeNudgeBtn = document.getElementById('floating-wa-close-nudge');
+      const floatingWaBtn = document.getElementById('floating-wa-btn');
 
-        trackedSections.forEach((section) => {
-          if (scrollPosition >= section.offsetTop) {
-            currentActive = section.id;
+      let nudgeDismissed = false;
+
+      if (closeNudgeBtn && nudgeEl) {
+        closeNudgeBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          nudgeDismissed = true;
+          nudgeEl.classList.add('hidden');
+        });
+      }
+
+      const sectionMessages = {
+        assessoria: {
+          nudge: 'Quer entender como funciona o atendimento? <strong>Fale com Fabrícia</strong>',
+          waText: 'Olá, Fabrícia! Vi a seção sobre a assessoria e gostaria de tirar uma dúvida rápida.',
+        },
+        'fases-jornada': {
+          nudge: 'Não sabe em qual fase se encaixa? <strong>Vamos conversar</strong>',
+          waText: 'Olá, Fabrícia! Gostaria de saber qual fase e estrutura fazem mais sentido para o meu momento hoje.',
+        },
+        'w1-xp': {
+          nudge: 'Dúvidas sobre custódia na XP ou W1 Capital? <strong>Pergunte aqui</strong>',
+          waText: 'Olá, Fabrícia! Tenho dúvidas sobre como funciona a conta na XP Investimentos e a assessoria na W1 Capital.',
+        },
+        'modelos-fee': {
+          nudge: 'Qual modelo combina mais com você: Fee-Based ou Fixo? <strong>Consulte</strong>',
+          waText: 'Olá, Fabrícia! Quero entender qual modelo de remuneração (Fee-Based, Fee Fixo ou Tradicional) combina mais comigo.',
+        },
+        planejador: {
+          nudge: 'Gostou da simulação? <strong>Refine seu plano com Fabrícia</strong>',
+          waText: 'Olá, Fabrícia! Estava mexendo no planejador da página e gostaria de validar meu plano de aportes.',
+        },
+        's1nc-360': {
+          nudge: 'Quer ajuda para configurar seu fluxo no S1NC? <strong>Chame no WhatsApp</strong>',
+          waText: 'Olá, Fabrícia! Vi o S1NC 360 na página e quero ajuda para organizar meu planejamento financeiro.',
+        },
+      };
+
+      const updateScrollState = () => {
+        const scrollPos = window.scrollY + window.innerHeight * 0.35;
+        let currentSectionId = trackedSections[0]?.id || 'assessoria';
+
+        trackedSections.forEach((sec) => {
+          if (scrollPos >= sec.offsetTop) {
+            currentSectionId = sec.id;
           }
         });
 
-        setActiveFloatingLink(currentActive);
-        updateContextualWhatsApp(currentActive);
+        setActiveNav(currentSectionId);
+
+        const mobileScroller = document.getElementById('mobile-top-nav-scroller');
+        const activeMobileLink = mobileScroller?.querySelector(`.top-nav-link[data-nav-target="${currentSectionId}"]`);
+        if (activeMobileLink && mobileScroller && mobileScroller.scrollWidth > mobileScroller.clientWidth) {
+          const linkLeft = activeMobileLink.offsetLeft - 12;
+          mobileScroller.scrollTo({ left: Math.max(0, linkLeft), behavior: 'smooth' });
+        }
+
+        if (!nudgeDismissed && nudgeEl && nudgeTextEl && sectionMessages[currentSectionId]) {
+          nudgeTextEl.innerHTML = sectionMessages[currentSectionId].nudge;
+        }
+        if (floatingWaBtn && sectionMessages[currentSectionId] && currentSectionId !== 'planejador') {
+          floatingWaBtn.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(
+            sectionMessages[currentSectionId].waText
+          )}`;
+        }
       };
 
-      window.addEventListener('scroll', updateActiveSectionOnScroll, { passive: true });
-      updateActiveSectionOnScroll();
+      window.addEventListener('scroll', updateScrollState, { passive: true });
+      updateScrollState();
 
-      // -------------------------------------------------------------------
-      // 5. ALTERNÂNCIA DE TELAS INTERATIVAS DO APP S1NC
-      // -------------------------------------------------------------------
-      const s1ncTabBtns = document.querySelectorAll('.s1nc-tab-btn');
+      // Abas interativas do App S1NC 360
+      const s1ncTabs = document.querySelectorAll('.s1nc-tab-btn');
       const s1ncViews = {
         planejamento: document.getElementById('s1nc-view-planejamento'),
         objetivos: document.getElementById('s1nc-view-objetivos'),
         patrimonio: document.getElementById('s1nc-view-patrimonio'),
       };
 
-      s1ncTabBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const target = btn.getAttribute('data-s1nc-screen');
+      s1ncTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const selected = tab.getAttribute('data-s1nc-screen');
 
-          s1ncTabBtns.forEach((item) => {
-            item.classList.remove('bg-petrol-card', 'border-emerald-soft/70', 'shadow-petrol');
-            item.classList.add('bg-petrol-card/50', 'border-petrol-border');
+          s1ncTabs.forEach((btn) => {
+            const isActive = btn.getAttribute('data-s1nc-screen') === selected;
+            const statusLabel = btn.querySelector('span:last-child');
+
+            if (isActive) {
+              btn.classList.remove('bg-petrol-card/50', 'border-petrol-border', 'hover:border-gold/50');
+              btn.classList.add('bg-petrol-card', 'border-emerald-soft/70', 'shadow-petrol');
+              if (statusLabel) statusLabel.textContent = 'Ativo';
+            } else {
+              btn.classList.remove('bg-petrol-card', 'border-emerald-soft/70', 'shadow-petrol');
+              btn.classList.add('bg-petrol-card/50', 'border-petrol-border', 'hover:border-gold/50');
+              if (statusLabel) statusLabel.innerHTML = 'Ver tela &#8594;';
+            }
           });
 
-          btn.classList.remove('bg-petrol-card/50', 'border-petrol-border');
-          btn.classList.add('bg-petrol-card', 'border-emerald-soft/70', 'shadow-petrol');
-
-          Object.keys(s1ncViews).forEach((key) => {
-            if (s1ncViews[key]) {
-              if (key === target) {
-                s1ncViews[key].classList.remove('hidden');
-              } else {
-                s1ncViews[key].classList.add('hidden');
-              }
+          Object.entries(s1ncViews).forEach(([key, viewEl]) => {
+            if (!viewEl) return;
+            if (key === selected) {
+              viewEl.classList.remove('hidden');
+            } else {
+              viewEl.classList.add('hidden');
             }
           });
         });
